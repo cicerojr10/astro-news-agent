@@ -16193,6 +16193,30 @@
       "link": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
       "score": 2.8,
       "published_utc": "2026-11-28T11:00:00+00:00"
+    },
+    "906f3f679cfdba8fcefdbab0": {
+      "ts": 1795909746,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-11-28T19:17:04+00:00"
+    },
+    "8f4b45de48f573cd6e278adf": {
+      "ts": 1795909747,
+      "source": "Spaceflight Now",
+      "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+      "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+      "score": 3.6,
+      "published_utc": "2026-11-28T10:11:47+00:00"
+    },
+    "8bdd94e2ac082897f16d3c42": {
+      "ts": 1795909748,
+      "source": "NASASpaceflight",
+      "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+      "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+      "score": 3.6,
+      "published_utc": "2026-11-28T21:44:33+00:00"
     }
   },
   "digest_queue": [
@@ -17767,30 +17791,6 @@
       "day_brt": "2026-11-27",
       "resumo_pt": "Resumo (PT-BR): Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut by Eleanor Day November 27, 2026 written by Eleanor Day November 27, 2026 1 Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival of its first stage at Space Launch Complex 14 (SLC-14) at Cape Canaveral Space Force Station on Nov. Following a 17-day cross-country road trip from Washington, the booster has entered SLC-14’s Horizontal Integration Facility (HIF) ahead of a pad-in-the-loop wet dress rehearsal campaign.",
       "queued_ts": 1795808559
-    },
-    {
-      "fp": "7505bd73abe11b290135850d",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-11-28T05:05:00+00:00",
-      "day_brt": "2026-11-28",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1795862369
-    },
-    {
-      "fp": "6517f37a7de3c5eacffa3f87",
-      "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
-      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-      "source": "Spaceflight Now",
-      "score": 4.680000000000001,
-      "is_anomaly": false,
-      "published_utc": "2026-11-28T14:05:09+00:00",
-      "day_brt": "2026-11-28",
-      "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network Will Robinson-Smith November 28, 2026 2:05 p.m.",
-      "queued_ts": 1795890384
     }
   ],
   "digests_sent": {
@@ -18560,6 +18560,9 @@
     },
     "2026-11-27": {
       "morning": true
+    },
+    "2026-11-28": {
+      "night": true
     }
   },
   "sent_updates": {
@@ -18605,7 +18608,10 @@
     },
     "2026-11-28": {
       "7505bd73abe11b290135850d": true,
-      "6517f37a7de3c5eacffa3f87": true
+      "6517f37a7de3c5eacffa3f87": true,
+      "906f3f679cfdba8fcefdbab0": true,
+      "8f4b45de48f573cd6e278adf": true,
+      "8bdd94e2ac082897f16d3c42": true
     }
   }
 }
