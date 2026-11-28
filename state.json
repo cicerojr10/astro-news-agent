@@ -16161,6 +16161,38 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
       "score": 4.0,
       "published_utc": "2026-11-28T05:05:00+00:00"
+    },
+    "6517f37a7de3c5eacffa3f87": {
+      "ts": 1795890381,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-11-28T14:05:09+00:00"
+    },
+    "94cebc0d88c79e0caaae297d": {
+      "ts": 1795890383,
+      "source": "Space.com",
+      "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+      "link": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+      "score": 2.8,
+      "published_utc": "2026-11-28T17:35:14+00:00"
+    },
+    "d7b8513635669f6dcf006425": {
+      "ts": 1795890383,
+      "source": "Space.com",
+      "title": "Space in Macy’s 100 Thanksgiving Day parades",
+      "link": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+      "score": 2.8,
+      "published_utc": "2026-11-28T13:00:00+00:00"
+    },
+    "aed53c1908c9845ae64375f2": {
+      "ts": 1795890383,
+      "source": "Space.com",
+      "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+      "link": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+      "score": 2.8,
+      "published_utc": "2026-11-28T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -17747,6 +17779,18 @@
       "day_brt": "2026-11-28",
       "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
       "queued_ts": 1795862369
+    },
+    {
+      "fp": "6517f37a7de3c5eacffa3f87",
+      "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "source": "Spaceflight Now",
+      "score": 4.680000000000001,
+      "is_anomaly": false,
+      "published_utc": "2026-11-28T14:05:09+00:00",
+      "day_brt": "2026-11-28",
+      "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network Will Robinson-Smith November 28, 2026 2:05 p.m.",
+      "queued_ts": 1795890384
     }
   ],
   "digests_sent": {
@@ -18560,7 +18604,8 @@
       "1b9e202ab0a9098186c8f384": true
     },
     "2026-11-28": {
-      "7505bd73abe11b290135850d": true
+      "7505bd73abe11b290135850d": true,
+      "6517f37a7de3c5eacffa3f87": true
     }
   }
 }
