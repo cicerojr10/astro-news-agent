@@ -16284,6 +16284,14 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
       "score": 2.8,
       "published_utc": "2026-11-29T11:00:00+00:00"
+    },
+    "537825a15464521d616cb94b": {
+      "ts": 1795986006,
+      "source": "NASA Breaking News",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "score": 4.0,
+      "published_utc": "2026-11-29T20:17:39+00:00"
     }
   },
   "digest_queue": [
@@ -17858,6 +17866,18 @@
       "day_brt": "2026-11-27",
       "resumo_pt": "Resumo (PT-BR): Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut by Eleanor Day November 27, 2026 written by Eleanor Day November 27, 2026 1 Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival of its first stage at Space Launch Complex 14 (SLC-14) at Cape Canaveral Space Force Station on Nov. Following a 17-day cross-country road trip from Washington, the booster has entered SLC-14’s Horizontal Integration Facility (HIF) ahead of a pad-in-the-loop wet dress rehearsal campaign.",
       "queued_ts": 1795808559
+    },
+    {
+      "fp": "537825a15464521d616cb94b",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-11-29T20:17:39+00:00",
+      "day_brt": "2026-11-29",
+      "resumo_pt": "Resumo (PT-BR): 2 min read NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 Gerelle Q. Dodson Nov 29, 2026 RELEASE 26-099 NASA Headquarters Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov.",
+      "queued_ts": 1795986010
     }
   ],
   "digests_sent": {
@@ -18684,7 +18704,8 @@
       "8bdd94e2ac082897f16d3c42": true
     },
     "2026-11-29": {
-      "a6b703bb1f241ae95699238f": true
+      "a6b703bb1f241ae95699238f": true,
+      "537825a15464521d616cb94b": true
     }
   }
 }
