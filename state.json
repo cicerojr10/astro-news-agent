@@ -16226,6 +16226,22 @@
       "score": 0.0,
       "published_utc": "2026-11-28T14:05:09+00:00",
       "note": "not_today"
+    },
+    "a6b703bb1f241ae95699238f": {
+      "ts": 1795956862,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "score": 4.0,
+      "published_utc": "2026-11-29T05:05:00+00:00"
+    },
+    "0854f1761a792de129571100": {
+      "ts": 1795956865,
+      "source": "Space.com",
+      "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "score": 2.8,
+      "published_utc": "2026-11-29T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -18572,6 +18588,9 @@
     },
     "2026-11-28": {
       "night": true
+    },
+    "2026-11-29": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -18621,6 +18640,9 @@
       "906f3f679cfdba8fcefdbab0": true,
       "8f4b45de48f573cd6e278adf": true,
       "8bdd94e2ac082897f16d3c42": true
+    },
+    "2026-11-29": {
+      "a6b703bb1f241ae95699238f": true
     }
   }
 }
