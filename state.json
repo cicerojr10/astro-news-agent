@@ -16217,6 +16217,15 @@
       "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
       "score": 3.6,
       "published_utc": "2026-11-28T21:44:33+00:00"
+    },
+    "f5bf5181d85b259854d27bf4": {
+      "ts": 1795923131,
+      "source": "Spaceflight Now",
+      "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "score": 0.0,
+      "published_utc": "2026-11-28T14:05:09+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
