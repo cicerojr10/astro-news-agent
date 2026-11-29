@@ -16242,6 +16242,48 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
       "score": 2.8,
       "published_utc": "2026-11-29T11:00:00+00:00"
+    },
+    "add0eb3a7a41f6774c10b9b7": {
+      "ts": 1795978543,
+      "source": "Spaceflight Now",
+      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "score": 0.0,
+      "published_utc": "2026-11-28T19:17:04+00:00",
+      "note": "not_today"
+    },
+    "ff8ec53e2f4b2c16a867a0d7": {
+      "ts": 1795978544,
+      "source": "NASASpaceflight",
+      "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
+      "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+      "score": 0.0,
+      "published_utc": "2026-11-28T21:44:33+00:00",
+      "note": "not_today"
+    },
+    "30e814f87b4c1ef6ef281aed": {
+      "ts": 1795978545,
+      "source": "Space.com",
+      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
+      "score": 2.8,
+      "published_utc": "2026-11-29T14:35:32+00:00"
+    },
+    "35921ed36d49033651fcbc35": {
+      "ts": 1795978545,
+      "source": "Space.com",
+      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+      "link": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
+      "score": 2.8,
+      "published_utc": "2026-11-29T14:00:00+00:00"
+    },
+    "0f19cf3c8dbaa0171a1a2099": {
+      "ts": 1795978545,
+      "source": "Space.com",
+      "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "score": 2.8,
+      "published_utc": "2026-11-29T11:00:00+00:00"
     }
   },
   "digest_queue": [
