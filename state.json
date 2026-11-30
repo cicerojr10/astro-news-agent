@@ -16292,6 +16292,15 @@
       "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
       "score": 4.0,
       "published_utc": "2026-11-29T20:17:39+00:00"
+    },
+    "e4243b0b391bd2997f4d97b0": {
+      "ts": 1796005728,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX to launch Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "score": 0.0,
+      "published_utc": "2026-11-28T14:05:09+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
