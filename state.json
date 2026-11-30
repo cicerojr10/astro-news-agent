@@ -16310,6 +16310,54 @@
       "score": 0.0,
       "published_utc": "2026-11-28T14:05:09+00:00",
       "note": "not_today"
+    },
+    "186a124cf8134911e4441ef7": {
+      "ts": 1796082366,
+      "source": "NASA Breaking News",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "score": 4.0,
+      "published_utc": "2026-11-30T16:16:57+00:00"
+    },
+    "12c9a2391218bc51f6541120": {
+      "ts": 1796082367,
+      "source": "Space.com",
+      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+      "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
+      "score": 2.8,
+      "published_utc": "2026-11-30T21:30:00+00:00"
+    },
+    "cb46dbf90933800c5a114b63": {
+      "ts": 1796082367,
+      "source": "Space.com",
+      "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+      "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+      "score": 2.8,
+      "published_utc": "2026-11-30T19:31:59+00:00"
+    },
+    "dcf6d4d4c85f2a68e45aed35": {
+      "ts": 1796082367,
+      "source": "Space.com",
+      "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
+      "link": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
+      "score": 8.399999999999999,
+      "published_utc": "2026-11-30T17:00:00+00:00"
+    },
+    "4cab6f0559369193c627a805": {
+      "ts": 1796082368,
+      "source": "Space.com",
+      "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+      "score": 2.8,
+      "published_utc": "2026-11-30T16:01:35+00:00"
+    },
+    "e16dfc3394510f1349bd03d8": {
+      "ts": 1796082368,
+      "source": "Space.com",
+      "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+      "link": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+      "score": 2.8,
+      "published_utc": "2026-11-30T13:00:54+00:00"
     }
   },
   "digest_queue": [
@@ -18673,7 +18721,8 @@
       "morning": true
     },
     "2026-11-30": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
@@ -18727,6 +18776,10 @@
     "2026-11-29": {
       "a6b703bb1f241ae95699238f": true,
       "537825a15464521d616cb94b": true
+    },
+    "2026-11-30": {
+      "dcf6d4d4c85f2a68e45aed35": true,
+      "186a124cf8134911e4441ef7": true
     }
   }
 }
