@@ -16301,6 +16301,15 @@
       "score": 0.0,
       "published_utc": "2026-11-28T14:05:09+00:00",
       "note": "not_today"
+    },
+    "2e430ba95215b00550b2a01d": {
+      "ts": 1796040079,
+      "source": "Spaceflight Now",
+      "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "score": 0.0,
+      "published_utc": "2026-11-28T14:05:09+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18661,6 +18670,9 @@
       "night": true
     },
     "2026-11-29": {
+      "morning": true
+    },
+    "2026-11-30": {
       "morning": true
     }
   },
