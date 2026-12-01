@@ -16358,6 +16358,23 @@
       "link": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
       "score": 2.8,
       "published_utc": "2026-11-30T13:00:54+00:00"
+    },
+    "b58bd271152c0894cca41b7c": {
+      "ts": 1796124785,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+      "score": 4.0,
+      "published_utc": "2026-12-01T05:05:00+00:00"
+    },
+    "b5590c5791f0acd9d7abbd2a": {
+      "ts": 1796124786,
+      "source": "Space.com",
+      "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+      "score": 0.0,
+      "published_utc": "2026-11-30T23:00:00+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18723,6 +18740,9 @@
     "2026-11-30": {
       "morning": true,
       "night": true
+    },
+    "2026-12-01": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -18780,6 +18800,9 @@
     "2026-11-30": {
       "dcf6d4d4c85f2a68e45aed35": true,
       "186a124cf8134911e4441ef7": true
+    },
+    "2026-12-01": {
+      "b58bd271152c0894cca41b7c": true
     }
   }
 }
