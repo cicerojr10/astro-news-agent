@@ -16375,6 +16375,47 @@
       "score": 0.0,
       "published_utc": "2026-11-30T23:00:00+00:00",
       "note": "not_today"
+    },
+    "9876cd192ac7e1d6c3ac4391": {
+      "ts": 1796148416,
+      "source": "NASA Breaking News",
+      "title": "Hubble Spots Sea of Stars",
+      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "score": 4.0,
+      "published_utc": "2026-12-01T16:13:32+00:00"
+    },
+    "1aeb81a11549826a311d189b": {
+      "ts": 1796148417,
+      "source": "Spaceflight Now",
+      "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+      "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+      "score": 3.6,
+      "published_utc": "2026-12-01T15:47:48+00:00"
+    },
+    "5f075550aa79a51ef50666bf": {
+      "ts": 1796148419,
+      "source": "NASASpaceflight",
+      "title": "Starship V3 build and test timelines point toward rapid cadence",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+      "score": 3.6,
+      "published_utc": "2026-12-01T15:44:49+00:00"
+    },
+    "77e5738a00ebbaf292f49edd": {
+      "ts": 1796148419,
+      "source": "NASASpaceflight",
+      "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+      "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+      "score": 0.0,
+      "published_utc": "2026-11-30T13:04:28+00:00",
+      "note": "not_today"
+    },
+    "9d0ee7fc723f20c8732d4a16": {
+      "ts": 1796148419,
+      "source": "Space.com",
+      "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+      "score": 2.8,
+      "published_utc": "2026-12-01T13:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -17961,6 +18002,42 @@
       "day_brt": "2026-11-29",
       "resumo_pt": "Resumo (PT-BR): 2 min read NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 Gerelle Q. Dodson Nov 29, 2026 RELEASE 26-099 NASA Headquarters Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov.",
       "queued_ts": 1795986010
+    },
+    {
+      "fp": "9876cd192ac7e1d6c3ac4391",
+      "title": "Hubble Spots Sea of Stars",
+      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-01T16:13:32+00:00",
+      "day_brt": "2026-12-01",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Hubble Spots Sea of Stars HQ Web Team Dec 01, 2026 Image Article NASA, ESA, and S. Kober (NASA/Catholic University of America) An expanse of stars gleams in a rainbow of colors in this Nov.",
+      "queued_ts": 1796148421
+    },
+    {
+      "fp": "1aeb81a11549826a311d189b",
+      "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+      "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+      "source": "Spaceflight Now",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-01T15:47:48+00:00",
+      "day_brt": "2026-12-01",
+      "resumo_pt": "Resumo (PT-BR): Spectrum Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket Will Robinson-Smith December 1, 2026 3:47 p.m. An artist's rendering of Isar Aerospace's Spectrum Super Heavy rocket.",
+      "queued_ts": 1796148421
+    },
+    {
+      "fp": "5f075550aa79a51ef50666bf",
+      "title": "Starship V3 build and test timelines point toward rapid cadence",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-01T15:44:49+00:00",
+      "day_brt": "2026-12-01",
+      "resumo_pt": "Resumo (PT-BR): Starship V3 build and test timelines point toward rapid cadence by Joe Kangas December 1, 2026 written by Joe Kangas December 1, 2026 7 With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is turning out vehicles faster than ever. The newest ships are being stacked in under three weeks, while booster build times have dropped from almost three months to just over a month.",
+      "queued_ts": 1796148421
     }
   ],
   "digests_sent": {
@@ -18802,7 +18879,10 @@
       "186a124cf8134911e4441ef7": true
     },
     "2026-12-01": {
-      "b58bd271152c0894cca41b7c": true
+      "b58bd271152c0894cca41b7c": true,
+      "9876cd192ac7e1d6c3ac4391": true,
+      "1aeb81a11549826a311d189b": true,
+      "5f075550aa79a51ef50666bf": true
     }
   }
 }
