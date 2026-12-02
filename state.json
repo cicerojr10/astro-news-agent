@@ -16467,6 +16467,30 @@
       "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
       "score": 2.8,
       "published_utc": "2026-12-02T11:00:00+00:00"
+    },
+    "33f4e5e379b3f83cee095cdf": {
+      "ts": 1796234493,
+      "source": "NASA Breaking News",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "score": 4.0,
+      "published_utc": "2026-12-02T17:55:37+00:00"
+    },
+    "e4b4765be47af8ecc9d61565": {
+      "ts": 1796234494,
+      "source": "NASA Breaking News",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "score": 4.0,
+      "published_utc": "2026-12-02T17:04:56+00:00"
+    },
+    "500c9a521d9143077a2d4117": {
+      "ts": 1796234496,
+      "source": "Space.com",
+      "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+      "link": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+      "score": 2.8,
+      "published_utc": "2026-12-02T18:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -18101,6 +18125,30 @@
       "day_brt": "2026-12-02",
       "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
       "queued_ts": 1796199520
+    },
+    {
+      "fp": "33f4e5e379b3f83cee095cdf",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-02T17:55:37+00:00",
+      "day_brt": "2026-12-02",
+      "resumo_pt": "Resumo (PT-BR): 4 min read NASA Data Captures El Niño’s Kelvin Waves Off California Coastline Jet Propulsion Laboratory Dec 02, 2026 Article Based on data from the Surface Water and Ocean Topography (SWOT) satellite, this animation shows how El Niño-induced Kelvin waves have spread across the Pacific Ocean and up the west coasts of Central and North America in the past seven months. Credit: NASA’s Scientific Visualization Studio El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding.",
+      "queued_ts": 1796234497
+    },
+    {
+      "fp": "e4b4765be47af8ecc9d61565",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-02T17:04:56+00:00",
+      "day_brt": "2026-12-02",
+      "resumo_pt": "Resumo (PT-BR): 2 min read NASA Town Hall Schedule at AGU Fall Meeting NASA Dec 02, 2026 Article Contents Monday, December 7 Tuesday, December 8 Wednesday, December 9 Thursday, December 10 American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AM Opening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look Observations NASA Administrator Jared Issacman [NASA HQ] 158 - South MC 12:15 PM Meeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition Initiative Nina Pahlevan [NASAS HQ] Christopher Neigh [GSFC] 2007 - West MC 6:00 PM NASA Space Weather Town Hall Denise Hill Margaux Miller Jamie E Favors [NASA HQ] 2022 - 2024 West MC 6:00 PM Igniting Impact: How NASA Early Career Trailblazers are Driving Earth Science to Action Yaitza Luna-Cruz Cynthia Hall [NASA HQ] 2004 - West MC 6:00 PM Satellite Needs Working Group: Ten Years and Counting of User-Driven Science and Applications Pontus Olofsson Natasha Sadoff [MSFC] 2016 - West MC Tuesday, December 8 1:00 PM NASA Heliophysics Town Hall Denise Hill Joe Westlake [NASA HQ] 2008 - West MC 6:00 PM Expanding Earth Science Through Commercial Data: An Update from NASA Commercial Satellite Data Acquisition Program Melissa Yang Martin [NASA HQ] Dana Ostrenga [GSFC] [GSFC] 2004 - West MC 6:00 PM The Habitable Worlds Observatory: Synergies and Opportunities for the Planetary Science Community Raissa Estrela [JPL] Megan Andell [NASA HQ] Stefanie Milam [GSFC] 2018 - West MC Wednesday, December 9 1:00 PM NASA Earth Science Division Town Hall Ellen Gray Karen St Germain Julie Robinson [NASA HQ] 2022 - 2024 West MC 1:00 PM NASA Living with a Star Town Hall Kelly E Korreck Susanna C Finn Therese Moretto Jorgensen Dr. John Patrick McCormack Jared S Leisner Ursula K Rick Jeffery Hayes [NASA",
+      "queued_ts": 1796234497
     }
   ],
   "digests_sent": {
@@ -18918,7 +18966,9 @@
       "5f075550aa79a51ef50666bf": true
     },
     "2026-12-02": {
-      "82711b5f66ffe0559e3b9039": true
+      "82711b5f66ffe0559e3b9039": true,
+      "33f4e5e379b3f83cee095cdf": true,
+      "e4b4765be47af8ecc9d61565": true
     }
   }
 }
