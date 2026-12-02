@@ -16416,6 +16416,49 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
       "score": 2.8,
       "published_utc": "2026-12-01T13:00:00+00:00"
+    },
+    "82711b5f66ffe0559e3b9039": {
+      "ts": 1796199516,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+      "score": 4.0,
+      "published_utc": "2026-12-02T05:05:00+00:00"
+    },
+    "17089f1cc09970084b997783": {
+      "ts": 1796199516,
+      "source": "NASA Breaking News",
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "score": 0.0,
+      "published_utc": "2026-12-01T20:00:48+00:00",
+      "note": "not_today"
+    },
+    "d747e7edad6b5a87f3f31c99": {
+      "ts": 1796199520,
+      "source": "Space.com",
+      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "score": 2.8,
+      "published_utc": "2026-12-02T05:05:00+00:00"
+    },
+    "14a7eec4b66af491294dbcd8": {
+      "ts": 1796199520,
+      "source": "Space.com",
+      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+      "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+      "score": 0.0,
+      "published_utc": "2026-12-01T21:00:00+00:00",
+      "note": "not_today"
+    },
+    "597e6438c9e2a7efb863465c": {
+      "ts": 1796199520,
+      "source": "Space.com",
+      "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+      "score": 0.0,
+      "published_utc": "2026-12-01T20:00:00+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18038,6 +18081,18 @@
       "day_brt": "2026-12-01",
       "resumo_pt": "Resumo (PT-BR): Starship V3 build and test timelines point toward rapid cadence by Joe Kangas December 1, 2026 written by Joe Kangas December 1, 2026 7 With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is turning out vehicles faster than ever. The newest ships are being stacked in under three weeks, while booster build times have dropped from almost three months to just over a month.",
       "queued_ts": 1796148421
+    },
+    {
+      "fp": "82711b5f66ffe0559e3b9039",
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-02T05:05:00+00:00",
+      "day_brt": "2026-12-02",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1796199520
     }
   ],
   "digests_sent": {
@@ -18823,36 +18878,6 @@
     }
   },
   "sent_updates": {
-    "2026-11-22": {
-      "d7271f0494e43a4b276f45cc": true,
-      "068c795780ec2477d1b5564d": true,
-      "079c18f941fc29c519e43e32": true
-    },
-    "2026-11-23": {
-      "6a25e6f49e53c818208e4e90": true,
-      "5f93af81bafde8693807b332": true,
-      "9a1694f56b4a61fefb91c0ec": true,
-      "640f9e4d01433db8802935a0": true,
-      "833665bb79fe6c80b4b7142e": true,
-      "a4a1f29c0b7ee6a3fa6d1908": true
-    },
-    "2026-11-24": {
-      "23ab6daebc50581932276e57": true,
-      "4798c5c30f71f4a94e2c31e1": true,
-      "8620062e69af439e9eb14ad3": true,
-      "f246a22ddc159ff6b8ac1d16": true,
-      "a3adacc20f30d7c52447419f": true,
-      "999cba1a8e5bea95d83cfbd4": true
-    },
-    "2026-11-25": {
-      "470add483f690caf990e4fca": true,
-      "20c561ba532bd86ae9b100dd": true,
-      "e128a1df3860b90784b41687": true,
-      "ddb687614a74a984c519a788": true,
-      "226fcbd60c766d7b07b2b37a": true,
-      "5a933c5bad029c60efe2d574": true,
-      "7f23fa3d428e22bc055325bf": true
-    },
     "2026-11-26": {
       "a923dd9abec857a688c1d627": true,
       "39f26d8fd5f251c273b3a7fb": true
@@ -18883,6 +18908,9 @@
       "9876cd192ac7e1d6c3ac4391": true,
       "1aeb81a11549826a311d189b": true,
       "5f075550aa79a51ef50666bf": true
+    },
+    "2026-12-02": {
+      "82711b5f66ffe0559e3b9039": true
     }
   }
 }
