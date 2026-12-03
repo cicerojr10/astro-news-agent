@@ -16576,6 +16576,46 @@
       "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
       "score": 2.8,
       "published_utc": "2026-12-03T13:00:00+00:00"
+    },
+    "0e45e4050e52cabf5db876e1": {
+      "ts": 1796335186,
+      "source": "NASA Breaking News",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "score": 4.0,
+      "published_utc": "2026-12-03T21:14:28+00:00"
+    },
+    "a1852482dc45bc3157cc74b7": {
+      "ts": 1796335186,
+      "source": "NASA Breaking News",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "score": 4.0,
+      "published_utc": "2026-12-03T17:00:00+00:00"
+    },
+    "9acc943a10cdf44458aa9800": {
+      "ts": 1796335189,
+      "source": "NASASpaceflight",
+      "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+      "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+      "score": 3.6,
+      "published_utc": "2026-12-03T21:01:59+00:00"
+    },
+    "463e97b96bf71bfcc950ac73": {
+      "ts": 1796335189,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-03T20:54:01+00:00"
+    },
+    "69ab4c20c12d2a3e79f8b947": {
+      "ts": 1796335189,
+      "source": "Space.com",
+      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+      "score": 2.8,
+      "published_utc": "2026-12-03T20:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -18246,6 +18286,42 @@
       "day_brt": "2026-12-03",
       "resumo_pt": "Resumo (PT-BR): 1 min read Astronaut Installs IROSA HQ Web Team Dec 03, 2026 Image Article CSA/Joshua Kutryk NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW.",
       "queued_ts": 1796317812
+    },
+    {
+      "fp": "0e45e4050e52cabf5db876e1",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-03T21:14:28+00:00",
+      "day_brt": "2026-12-03",
+      "resumo_pt": "Resumo (PT-BR): 3 min read NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years Jennifer M. Dooren Dec 03, 2026 RELEASE 26-100 NASA Headquarters Photo of Dr.",
+      "queued_ts": 1796335191
+    },
+    {
+      "fp": "a1852482dc45bc3157cc74b7",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-03T17:00:00+00:00",
+      "day_brt": "2026-12-03",
+      "resumo_pt": "Resumo (PT-BR): 3 Min Read I Am Artemis: Patricia Ortiz Patricia Ortiz stands in front of a mural at NASA’s Armstrong Flight Research Center in Edwards, California, depicting the progress of NASA aviation and space exportation. Credits: NASA/Carla Escamilla Teresa Whiting NASA Armstrong Public Affairs Specialist Dec 03, 2026 Article When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.",
+      "queued_ts": 1796335191
+    },
+    {
+      "fp": "9acc943a10cdf44458aa9800",
+      "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+      "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-03T21:01:59+00:00",
+      "day_brt": "2026-12-03",
+      "resumo_pt": "Resumo (PT-BR): Europa Clipper completes flyby of Earth on way to Jupiter system by Justin Davenport December 3, 2026 written by Justin Davenport December 3, 2026 2 NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system.",
+      "queued_ts": 1796335191
     }
   ],
   "digests_sent": {
@@ -19074,7 +19150,10 @@
       "d23ee759b6ffbb9fe770323f": true,
       "7a9e11ea07b6c9b5009ff8fc": true,
       "ba8375bd75bf1253705f3a89": true,
-      "52b0d5fd8fcf7072acf6fcff": true
+      "52b0d5fd8fcf7072acf6fcff": true,
+      "0e45e4050e52cabf5db876e1": true,
+      "a1852482dc45bc3157cc74b7": true,
+      "9acc943a10cdf44458aa9800": true
     }
   }
 }
