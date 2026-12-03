@@ -16560,6 +16560,22 @@
       "score": 0.0,
       "published_utc": "2026-12-02T19:25:07+00:00",
       "note": "not_today"
+    },
+    "52b0d5fd8fcf7072acf6fcff": {
+      "ts": 1796317808,
+      "source": "NASA Breaking News",
+      "title": "Astronaut Installs IROSA",
+      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "score": 4.0,
+      "published_utc": "2026-12-03T15:40:36+00:00"
+    },
+    "328ba8c6923fd45d85ac66eb": {
+      "ts": 1796317811,
+      "source": "Space.com",
+      "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
+      "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
+      "score": 2.8,
+      "published_utc": "2026-12-03T13:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -18218,6 +18234,18 @@
       "day_brt": "2026-12-02",
       "resumo_pt": "Resumo (PT-BR): 2 min read NASA Town Hall Schedule at AGU Fall Meeting NASA Dec 02, 2026 Article Contents Monday, December 7 Tuesday, December 8 Wednesday, December 9 Thursday, December 10 American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AM Opening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look Observations NASA Administrator Jared Issacman [NASA HQ] 158 - South MC 12:15 PM Meeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition Initiative Nina Pahlevan [NASAS HQ] Christopher Neigh [GSFC] 2007 - West MC 6:00 PM NASA Space Weather Town Hall Denise Hill Margaux Miller Jamie E Favors [NASA HQ] 2022 - 2024 West MC 6:00 PM Igniting Impact: How NASA Early Career Trailblazers are Driving Earth Science to Action Yaitza Luna-Cruz Cynthia Hall [NASA HQ] 2004 - West MC 6:00 PM Satellite Needs Working Group: Ten Years and Counting of User-Driven Science and Applications Pontus Olofsson Natasha Sadoff [MSFC] 2016 - West MC Tuesday, December 8 1:00 PM NASA Heliophysics Town Hall Denise Hill Joe Westlake [NASA HQ] 2008 - West MC 6:00 PM Expanding Earth Science Through Commercial Data: An Update from NASA Commercial Satellite Data Acquisition Program Melissa Yang Martin [NASA HQ] Dana Ostrenga [GSFC] [GSFC] 2004 - West MC 6:00 PM The Habitable Worlds Observatory: Synergies and Opportunities for the Planetary Science Community Raissa Estrela [JPL] Megan Andell [NASA HQ] Stefanie Milam [GSFC] 2018 - West MC Wednesday, December 9 1:00 PM NASA Earth Science Division Town Hall Ellen Gray Karen St Germain Julie Robinson [NASA HQ] 2022 - 2024 West MC 1:00 PM NASA Living with a Star Town Hall Kelly E Korreck Susanna C Finn Therese Moretto Jorgensen Dr. John Patrick McCormack Jared S Leisner Ursula K Rick Jeffery Hayes [NASA",
       "queued_ts": 1796234497
+    },
+    {
+      "fp": "52b0d5fd8fcf7072acf6fcff",
+      "title": "Astronaut Installs IROSA",
+      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-03T15:40:36+00:00",
+      "day_brt": "2026-12-03",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Astronaut Installs IROSA HQ Web Team Dec 03, 2026 Image Article CSA/Joshua Kutryk NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW.",
+      "queued_ts": 1796317812
     }
   ],
   "digests_sent": {
@@ -19045,7 +19073,8 @@
     "2026-12-03": {
       "d23ee759b6ffbb9fe770323f": true,
       "7a9e11ea07b6c9b5009ff8fc": true,
-      "ba8375bd75bf1253705f3a89": true
+      "ba8375bd75bf1253705f3a89": true,
+      "52b0d5fd8fcf7072acf6fcff": true
     }
   }
 }
