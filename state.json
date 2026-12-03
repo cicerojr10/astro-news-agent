@@ -16491,6 +16491,75 @@
       "link": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
       "score": 2.8,
       "published_utc": "2026-12-02T18:00:00+00:00"
+    },
+    "d23ee759b6ffbb9fe770323f": {
+      "ts": 1796302698,
+      "source": "NASA Breaking News",
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "score": 4.0,
+      "published_utc": "2026-12-03T07:56:43+00:00"
+    },
+    "7a9e11ea07b6c9b5009ff8fc": {
+      "ts": 1796302698,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "score": 4.0,
+      "published_utc": "2026-12-03T05:05:00+00:00"
+    },
+    "ba8375bd75bf1253705f3a89": {
+      "ts": 1796302699,
+      "source": "NASA Breaking News",
+      "title": "America’s First Homestead Claim",
+      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "score": 4.0,
+      "published_utc": "2026-12-03T05:01:00+00:00"
+    },
+    "c6e66084c9574286abbae372": {
+      "ts": 1796302699,
+      "source": "NASA Breaking News",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "score": 0.0,
+      "published_utc": "2026-12-02T20:22:56+00:00",
+      "note": "not_today"
+    },
+    "0448664b803f4b56bcd709a3": {
+      "ts": 1796302701,
+      "source": "NASASpaceflight",
+      "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+      "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+      "score": 0.0,
+      "published_utc": "2026-12-02T22:06:02+00:00",
+      "note": "not_today"
+    },
+    "4cf0bd4833b24e97b6270eca": {
+      "ts": 1796302701,
+      "source": "NASASpaceflight",
+      "title": "Latitude advances Zephyr second stage from factory to test stand",
+      "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+      "score": 0.0,
+      "published_utc": "2026-12-02T21:48:23+00:00",
+      "note": "not_today"
+    },
+    "9c3cb645965f16be087c8019": {
+      "ts": 1796302701,
+      "source": "Space.com",
+      "title": "Dark energy may emerge from the same force that holds the universe together",
+      "link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+      "score": 0.0,
+      "published_utc": "2026-12-02T20:00:00+00:00",
+      "note": "not_today"
+    },
+    "8ce806129588429d8d7f11eb": {
+      "ts": 1796302701,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
+      "score": 0.0,
+      "published_utc": "2026-12-02T19:25:07+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18931,6 +19000,9 @@
     },
     "2026-12-01": {
       "morning": true
+    },
+    "2026-12-03": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -18969,6 +19041,11 @@
       "82711b5f66ffe0559e3b9039": true,
       "33f4e5e379b3f83cee095cdf": true,
       "e4b4765be47af8ecc9d61565": true
+    },
+    "2026-12-03": {
+      "d23ee759b6ffbb9fe770323f": true,
+      "7a9e11ea07b6c9b5009ff8fc": true,
+      "ba8375bd75bf1253705f3a89": true
     }
   }
 }
