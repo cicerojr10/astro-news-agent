@@ -16633,6 +16633,22 @@
       "score": 0.0,
       "published_utc": "2026-12-04T01:38:38+00:00",
       "note": "not_today"
+    },
+    "da02dda3a4a0143ea93aacc4": {
+      "ts": 1796406813,
+      "source": "NASA Breaking News",
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "score": 4.0,
+      "published_utc": "2026-12-04T17:19:39+00:00"
+    },
+    "92a83bef1462ef794b0e0e29": {
+      "ts": 1796406816,
+      "source": "Space.com",
+      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+      "score": 2.8,
+      "published_utc": "2026-12-04T13:41:46+00:00"
     }
   },
   "digest_queue": [
@@ -18339,6 +18355,18 @@
       "day_brt": "2026-12-03",
       "resumo_pt": "Resumo (PT-BR): Europa Clipper completes flyby of Earth on way to Jupiter system by Justin Davenport December 3, 2026 written by Justin Davenport December 3, 2026 2 NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system.",
       "queued_ts": 1796335191
+    },
+    {
+      "fp": "da02dda3a4a0143ea93aacc4",
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-04T17:19:39+00:00",
+      "day_brt": "2026-12-04",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Artemis III Crew Inspects Orion HQ Web Team Dec 04, 2026 Image Article NASA/Kim Shiflett In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel.",
+      "queued_ts": 1796406817
     }
   ],
   "digests_sent": {
@@ -19176,7 +19204,8 @@
       "9acc943a10cdf44458aa9800": true
     },
     "2026-12-04": {
-      "09fd477c25428deafe33e3ea": true
+      "09fd477c25428deafe33e3ea": true,
+      "da02dda3a4a0143ea93aacc4": true
     }
   }
 }
