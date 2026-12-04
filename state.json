@@ -16616,6 +16616,23 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
       "score": 2.8,
       "published_utc": "2026-12-03T20:00:00+00:00"
+    },
+    "09fd477c25428deafe33e3ea": {
+      "ts": 1796375321,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "score": 4.0,
+      "published_utc": "2026-12-04T05:05:00+00:00"
+    },
+    "082bdd1c423ca7da0d5a673a": {
+      "ts": 1796375323,
+      "source": "Spaceflight Now",
+      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+      "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "score": 0.0,
+      "published_utc": "2026-12-04T01:38:38+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18322,6 +18339,18 @@
       "day_brt": "2026-12-03",
       "resumo_pt": "Resumo (PT-BR): Europa Clipper completes flyby of Earth on way to Jupiter system by Justin Davenport December 3, 2026 written by Justin Davenport December 3, 2026 2 NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system.",
       "queued_ts": 1796335191
+    },
+    {
+      "fp": "09fd477c25428deafe33e3ea",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-04T05:05:00+00:00",
+      "day_brt": "2026-12-04",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1796375325
     }
   ],
   "digests_sent": {
@@ -19154,6 +19183,9 @@
       "0e45e4050e52cabf5db876e1": true,
       "a1852482dc45bc3157cc74b7": true,
       "9acc943a10cdf44458aa9800": true
+    },
+    "2026-12-04": {
+      "09fd477c25428deafe33e3ea": true
     }
   }
 }
