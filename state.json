@@ -18339,18 +18339,6 @@
       "day_brt": "2026-12-03",
       "resumo_pt": "Resumo (PT-BR): Europa Clipper completes flyby of Earth on way to Jupiter system by Justin Davenport December 3, 2026 written by Justin Davenport December 3, 2026 2 NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system.",
       "queued_ts": 1796335191
-    },
-    {
-      "fp": "09fd477c25428deafe33e3ea",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-04T05:05:00+00:00",
-      "day_brt": "2026-12-04",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1796375325
     }
   ],
   "digests_sent": {
@@ -19135,6 +19123,9 @@
       "morning": true
     },
     "2026-12-03": {
+      "morning": true
+    },
+    "2026-12-04": {
       "morning": true
     }
   },
