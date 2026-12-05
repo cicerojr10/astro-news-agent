@@ -16673,6 +16673,22 @@
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
       "score": 2.8,
       "published_utc": "2026-12-04T21:44:57+00:00"
+    },
+    "d7f5c9e68f90966da5b09108": {
+      "ts": 1796457244,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "score": 4.0,
+      "published_utc": "2026-12-05T05:05:00+00:00"
+    },
+    "86a652e5a5b4691ab7af2af8": {
+      "ts": 1796457247,
+      "source": "NASASpaceflight",
+      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "score": 3.6,
+      "published_utc": "2026-12-05T04:50:41+00:00"
     }
   },
   "digest_queue": [
@@ -18379,6 +18395,30 @@
       "day_brt": "2026-12-03",
       "resumo_pt": "Resumo (PT-BR): Europa Clipper completes flyby of Earth on way to Jupiter system by Justin Davenport December 3, 2026 written by Justin Davenport December 3, 2026 2 NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system.",
       "queued_ts": 1796335191
+    },
+    {
+      "fp": "d7f5c9e68f90966da5b09108",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-05T05:05:00+00:00",
+      "day_brt": "2026-12-05",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1796457248
+    },
+    {
+      "fp": "86a652e5a5b4691ab7af2af8",
+      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-05T04:50:41+00:00",
+      "day_brt": "2026-12-05",
+      "resumo_pt": "Resumo (PT-BR): Blue Origin fires up first New Glenn GS2 on historic B-2 stand by Chris Bergin December 4, 2026 written by Chris Bergin December 4, 2026 1 Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at NASA’s Stennis Space Center in Mississippi, as the company works toward its return to flight. The company announced the test on Friday, saying the stage’s two BE-3U engines were ignited after its propellant tanks were filled and pressurized.",
+      "queued_ts": 1796457248
     }
   ],
   "digests_sent": {
@@ -19221,6 +19261,10 @@
       "da02dda3a4a0143ea93aacc4": true,
       "8a30c28d2458f8bd3b093da3": true,
       "18662af2a45409a6e3e0c75f": true
+    },
+    "2026-12-05": {
+      "d7f5c9e68f90966da5b09108": true,
+      "86a652e5a5b4691ab7af2af8": true
     }
   }
 }
