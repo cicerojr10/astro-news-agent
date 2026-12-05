@@ -16689,6 +16689,14 @@
       "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
       "score": 3.6,
       "published_utc": "2026-12-05T04:50:41+00:00"
+    },
+    "1ba43ef77fee44dcb476d8fb": {
+      "ts": 1796497156,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-12-05T18:44:12+00:00"
     }
   },
   "digest_queue": [
@@ -18419,6 +18427,18 @@
       "day_brt": "2026-12-05",
       "resumo_pt": "Resumo (PT-BR): Blue Origin fires up first New Glenn GS2 on historic B-2 stand by Chris Bergin December 4, 2026 written by Chris Bergin December 4, 2026 1 Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at NASA’s Stennis Space Center in Mississippi, as the company works toward its return to flight. The company announced the test on Friday, saying the stage’s two BE-3U engines were ignited after its propellant tanks were filled and pressurized.",
       "queued_ts": 1796457248
+    },
+    {
+      "fp": "1ba43ef77fee44dcb476d8fb",
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "source": "Spaceflight Now",
+      "score": 4.680000000000001,
+      "is_anomaly": false,
+      "published_utc": "2026-12-05T18:44:12+00:00",
+      "day_brt": "2026-12-05",
+      "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO Will Robinson-Smith December 5, 2026 6:44 p.m. A SpaceX Falcon 9 rocket stands in the launch position at Space Launch Complex 4E at Vandenberg Space Force Base ahead of flying the NROL-132 mission for the National Reconnaissance Office.",
+      "queued_ts": 1796497158
     }
   ],
   "digests_sent": {
@@ -19264,7 +19284,8 @@
     },
     "2026-12-05": {
       "d7f5c9e68f90966da5b09108": true,
-      "86a652e5a5b4691ab7af2af8": true
+      "86a652e5a5b4691ab7af2af8": true,
+      "1ba43ef77fee44dcb476d8fb": true
     }
   }
 }
