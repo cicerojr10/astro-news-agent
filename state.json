@@ -16649,6 +16649,30 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
       "score": 2.8,
       "published_utc": "2026-12-04T13:41:46+00:00"
+    },
+    "8a30c28d2458f8bd3b093da3": {
+      "ts": 1796429832,
+      "source": "Spaceflight Now",
+      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "score": 3.6,
+      "published_utc": "2026-12-04T21:48:47+00:00"
+    },
+    "18662af2a45409a6e3e0c75f": {
+      "ts": 1796429833,
+      "source": "NASASpaceflight",
+      "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+      "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+      "score": 3.6,
+      "published_utc": "2026-12-04T21:08:03+00:00"
+    },
+    "e53e0a29d1489ead16e138b5": {
+      "ts": 1796429833,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-04T21:44:57+00:00"
     }
   },
   "digest_queue": [
@@ -18355,18 +18379,6 @@
       "day_brt": "2026-12-03",
       "resumo_pt": "Resumo (PT-BR): Europa Clipper completes flyby of Earth on way to Jupiter system by Justin Davenport December 3, 2026 written by Justin Davenport December 3, 2026 2 NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system.",
       "queued_ts": 1796335191
-    },
-    {
-      "fp": "da02dda3a4a0143ea93aacc4",
-      "title": "Artemis III Crew Inspects Orion",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-04T17:19:39+00:00",
-      "day_brt": "2026-12-04",
-      "resumo_pt": "Resumo (PT-BR): 1 min read Artemis III Crew Inspects Orion HQ Web Team Dec 04, 2026 Image Article NASA/Kim Shiflett In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel.",
-      "queued_ts": 1796406817
     }
   ],
   "digests_sent": {
@@ -19154,7 +19166,8 @@
       "morning": true
     },
     "2026-12-04": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
@@ -19205,7 +19218,9 @@
     },
     "2026-12-04": {
       "09fd477c25428deafe33e3ea": true,
-      "da02dda3a4a0143ea93aacc4": true
+      "da02dda3a4a0143ea93aacc4": true,
+      "8a30c28d2458f8bd3b093da3": true,
+      "18662af2a45409a6e3e0c75f": true
     }
   }
 }
