@@ -16723,6 +16723,15 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
       "score": 4.0,
       "published_utc": "2026-12-06T05:05:00+00:00"
+    },
+    "2458f99b80bf74c49dadf014": {
+      "ts": 1796583388,
+      "source": "Space.com",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "score": 0.0,
+      "published_utc": "2026-12-06T02:37:57+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
