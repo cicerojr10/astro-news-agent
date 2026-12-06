@@ -16715,6 +16715,14 @@
       "score": 0.0,
       "published_utc": "2026-12-06T02:37:57+00:00",
       "note": "not_today"
+    },
+    "34870622bc6754bfc0b1f4b4": {
+      "ts": 1796560236,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "score": 4.0,
+      "published_utc": "2026-12-06T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -19246,30 +19254,12 @@
     "2026-12-04": {
       "morning": true,
       "night": true
+    },
+    "2026-12-06": {
+      "morning": true
     }
   },
   "sent_updates": {
-    "2026-11-26": {
-      "a923dd9abec857a688c1d627": true,
-      "39f26d8fd5f251c273b3a7fb": true
-    },
-    "2026-11-27": {
-      "c3d5e335dc08e14de4f4a72d": true,
-      "4edce793dd252ae0eef94872": true,
-      "e9936fcfc0c17f34b1c71308": true,
-      "1b9e202ab0a9098186c8f384": true
-    },
-    "2026-11-28": {
-      "7505bd73abe11b290135850d": true,
-      "6517f37a7de3c5eacffa3f87": true,
-      "906f3f679cfdba8fcefdbab0": true,
-      "8f4b45de48f573cd6e278adf": true,
-      "8bdd94e2ac082897f16d3c42": true
-    },
-    "2026-11-29": {
-      "a6b703bb1f241ae95699238f": true,
-      "537825a15464521d616cb94b": true
-    },
     "2026-11-30": {
       "dcf6d4d4c85f2a68e45aed35": true,
       "186a124cf8134911e4441ef7": true
@@ -19304,6 +19294,9 @@
       "d7f5c9e68f90966da5b09108": true,
       "86a652e5a5b4691ab7af2af8": true,
       "1ba43ef77fee44dcb476d8fb": true
+    },
+    "2026-12-06": {
+      "34870622bc6754bfc0b1f4b4": true
     }
   }
 }
