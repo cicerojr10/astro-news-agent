@@ -16697,6 +16697,24 @@
       "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
       "score": 4.680000000000001,
       "published_utc": "2026-12-05T18:44:12+00:00"
+    },
+    "cce1bb6fb848b2c523224818": {
+      "ts": 1796527906,
+      "source": "Spaceflight Now",
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+      "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "score": 0.0,
+      "published_utc": "2026-12-05T18:44:12+00:00",
+      "note": "not_today"
+    },
+    "d4874faf64fb9930a55b5f96": {
+      "ts": 1796527907,
+      "source": "Space.com",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "score": 0.0,
+      "published_utc": "2026-12-06T02:37:57+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
