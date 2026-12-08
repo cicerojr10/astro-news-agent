@@ -16821,6 +16821,102 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
       "score": 4.0,
       "published_utc": "2026-12-08T08:16:43+00:00"
+    },
+    "2f7a95728c7b0d32bc720877": {
+      "ts": 1796767626,
+      "source": "NASA Breaking News",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T21:00:31+00:00"
+    },
+    "ca39f1fb76a2ef59d9b64e4f": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T18:04:11+00:00"
+    },
+    "055051547fc6023a756458da": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T18:00:51+00:00"
+    },
+    "f8d0b9e8e4586968b64a13e3": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T17:49:50+00:00"
+    },
+    "c0815267d158526232682d4b": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T17:49:08+00:00"
+    },
+    "49b4513aae268dc67506a60e": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T17:48:26+00:00"
+    },
+    "4a72f0794915cac3113d697c": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+      "link": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T17:46:49+00:00"
+    },
+    "26d315de3ce46f6d08e13f0a": {
+      "ts": 1796767627,
+      "source": "NASA Breaking News",
+      "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+      "link": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T17:46:07+00:00"
+    },
+    "7bd72d5151e950311ca4340a": {
+      "ts": 1796767630,
+      "source": "Space.com",
+      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+      "score": 2.8,
+      "published_utc": "2026-12-08T21:37:02+00:00"
+    },
+    "82e6541ab38236d6434ceaf3": {
+      "ts": 1796767630,
+      "source": "Space.com",
+      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+      "score": 2.8,
+      "published_utc": "2026-12-08T17:00:00+00:00"
+    },
+    "5e1696828050217398a4a4ae": {
+      "ts": 1796767631,
+      "source": "Space.com",
+      "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+      "link": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+      "score": 2.8,
+      "published_utc": "2026-12-08T14:00:00+00:00"
+    },
+    "222dd2bd9d118c053f42d840": {
+      "ts": 1796767631,
+      "source": "Space.com",
+      "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
+      "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+      "score": 2.8,
+      "published_utc": "2026-12-08T13:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -18563,6 +18659,102 @@
       "day_brt": "2026-12-05",
       "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO Will Robinson-Smith December 5, 2026 6:44 p.m. A SpaceX Falcon 9 rocket stands in the launch position at Space Launch Complex 4E at Vandenberg Space Force Base ahead of flying the NROL-132 mission for the National Reconnaissance Office.",
       "queued_ts": 1796497158
+    },
+    {
+      "fp": "2f7a95728c7b0d32bc720877",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T21:00:31+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): 3 min read NASA Selects First Vendors for Space Weather Constellation Jennifer M. Dooren Dec 08, 2026 RELEASE 26-102 NASA Headquarters Credit: NASA The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "ca39f1fb76a2ef59d9b64e4f",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T18:04:11+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal NASA’s Perseverance Views... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’ PIA26835 Credits: NASA/JPL-Caltech/ASU/MSSS/L.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "055051547fc6023a756458da",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T18:00:51+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): 9 min read NASA’s IMAP Reveals New Structures at Solar System’s Edge Mara Johnson-Groh Dec 08, 2026 Article Contents Summary Charting an invisible boundary Peek at heliosphere’s turbulent boundary Complex tail New look at old feature Narrowing in on interstellar conditions Our Milky Way home Summary Early results from NASA’s IMAP mission to chart the heliosphere, the protective shield surrounding our home in space, reveal new insights into the shape of the heliosphere and the structures that fill it. One new structure called the “filament” suggests the edges of the heliosphere are scalloped and change over time.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "f8d0b9e8e4586968b64a13e3",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T17:49:50+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Perseverance Captures Close-Up... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia PIA26832 Credits: NASA/JPL-Caltech/MSSS/P.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "c0815267d158526232682d4b",
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T17:49:08+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Perseverance’s Close-Up of... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch PIA26831 Credits: NASA/JPL-Caltech/MSSS/P.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "49b4513aae268dc67506a60e",
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T17:48:26+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Technicians Prepare... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Technicians Prepare Electra-Lite Radio for NASA’s Perseverance PIA26820 Credits: NASA/JPL-Caltech Image Addition Date: 12/08/2026 Downloads Technicians Prepare Electra-Lite Radio for NASA’s Perseverance JPEG (3.49 MB) Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "4a72f0794915cac3113d697c",
+      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+      "link": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T17:46:49+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Curiosity’s Close-Up of the... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Curiosity’s Close-Up of the ‘Nazca’ Drill Hole PIA26809 Credits: NASA/JPL-Caltech/MSSS Image Addition Date: 12/08/2026 Downloads Curiosity's Close-Up of the ‘Nazca’ Drill Hole JPEG (2.06 MB) PIA26809 Figure A JPEG (2.05 MB) Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet.",
+      "queued_ts": 1796767632
+    },
+    {
+      "fp": "26d315de3ce46f6d08e13f0a",
+      "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+      "link": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-08T17:46:07+00:00",
+      "day_brt": "2026-12-08",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Curiosity’s Close-up of... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Curiosity’s Close-up of Crystal Forms on ‘Nazca’ PIA26808 Credits: NASA/JPL-Caltech/MSSS Image Addition Date: 12/08/2026 Downloads Curiosity’s Close-up of Crystal Forms on ‘Nazca’ JPEG (5.65 MB) PIA26808 Figure A JPEG (5.64 MB) Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov.",
+      "queued_ts": 1796767632
     }
   ],
   "digests_sent": {
@@ -19410,7 +19602,10 @@
       "de632b0c9cc895025c1d41b0": true
     },
     "2026-12-08": {
-      "9223a2a65ebdb9d4b428837a": true
+      "9223a2a65ebdb9d4b428837a": true,
+      "2f7a95728c7b0d32bc720877": true,
+      "ca39f1fb76a2ef59d9b64e4f": true,
+      "055051547fc6023a756458da": true
     }
   }
 }
