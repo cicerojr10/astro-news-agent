@@ -16740,6 +16740,79 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
       "score": 4.0,
       "published_utc": "2026-12-07T05:05:00+00:00"
+    },
+    "e637a85087435978fc12fcd6": {
+      "ts": 1796688385,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "score": 4.0,
+      "published_utc": "2026-12-07T20:34:40+00:00"
+    },
+    "2a1aac9a1ce1e1f5577eff2a": {
+      "ts": 1796688386,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "score": 4.0,
+      "published_utc": "2026-12-07T20:31:28+00:00"
+    },
+    "de632b0c9cc895025c1d41b0": {
+      "ts": 1796688386,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "score": 4.0,
+      "published_utc": "2026-12-07T20:31:11+00:00"
+    },
+    "2e0a2094f86ac895740f80f7": {
+      "ts": 1796688386,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+      "score": 4.0,
+      "published_utc": "2026-12-07T20:30:27+00:00"
+    },
+    "4e51e81035c074649135b293": {
+      "ts": 1796688386,
+      "source": "NASA Breaking News",
+      "title": "Satellites in the Thermosphere",
+      "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+      "score": 4.0,
+      "published_utc": "2026-12-07T17:00:00+00:00"
+    },
+    "a11db81da0bf1a231d1eacc6": {
+      "ts": 1796688388,
+      "source": "Spaceflight Now",
+      "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+      "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+      "score": 3.6,
+      "published_utc": "2026-12-07T15:08:07+00:00"
+    },
+    "ffcf6cb92acd791afd154fdb": {
+      "ts": 1796688389,
+      "source": "NASASpaceflight",
+      "title": "Ship 43 static fires as Booster 24 heads to Port",
+      "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+      "score": 0.0,
+      "published_utc": "2026-12-04T21:08:03+00:00",
+      "note": "not_today"
+    },
+    "737174d6d8250eeafe8b708d": {
+      "ts": 1796688389,
+      "source": "Space.com",
+      "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
+      "score": 2.8,
+      "published_utc": "2026-12-07T16:10:08+00:00"
+    },
+    "a24ec7db4608fea8c96bfa48": {
+      "ts": 1796688389,
+      "source": "Space.com",
+      "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+      "link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+      "score": 2.8,
+      "published_utc": "2026-12-07T13:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19276,7 +19349,8 @@
       "morning": true
     },
     "2026-12-07": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
@@ -19319,7 +19393,10 @@
       "34870622bc6754bfc0b1f4b4": true
     },
     "2026-12-07": {
-      "efea8fb6b2b11111797fab1e": true
+      "efea8fb6b2b11111797fab1e": true,
+      "e637a85087435978fc12fcd6": true,
+      "2a1aac9a1ce1e1f5577eff2a": true,
+      "de632b0c9cc895025c1d41b0": true
     }
   }
 }
