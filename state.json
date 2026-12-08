@@ -16813,6 +16813,14 @@
       "link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
       "score": 2.8,
       "published_utc": "2026-12-07T13:00:00+00:00"
+    },
+    "9223a2a65ebdb9d4b428837a": {
+      "ts": 1796728429,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "score": 4.0,
+      "published_utc": "2026-12-08T08:16:43+00:00"
     }
   },
   "digest_queue": [
@@ -19351,6 +19359,9 @@
     "2026-12-07": {
       "morning": true,
       "night": true
+    },
+    "2026-12-08": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -19397,6 +19408,9 @@
       "e637a85087435978fc12fcd6": true,
       "2a1aac9a1ce1e1f5577eff2a": true,
       "de632b0c9cc895025c1d41b0": true
+    },
+    "2026-12-08": {
+      "9223a2a65ebdb9d4b428837a": true
     }
   }
 }
