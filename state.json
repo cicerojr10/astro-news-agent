@@ -16925,6 +16925,40 @@
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
       "score": 2.8,
       "published_utc": "2026-12-08T22:06:32+00:00"
+    },
+    "a04d164f29a6daa26c37bdd9": {
+      "ts": 1796799126,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T05:05:00+00:00"
+    },
+    "046060605d6992a5bf83e961": {
+      "ts": 1796799126,
+      "source": "NASA Breaking News",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T05:01:00+00:00"
+    },
+    "59e2e13827b1a276453374b5": {
+      "ts": 1796799126,
+      "source": "NASA Breaking News",
+      "title": "December 2026 Satellite Puzzler",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "score": 0.0,
+      "published_utc": "2026-12-08T22:08:54+00:00",
+      "note": "not_today"
+    },
+    "e7b69e72adf70f0186eaf55c": {
+      "ts": 1796799129,
+      "source": "NASASpaceflight",
+      "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+      "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+      "score": 0.0,
+      "published_utc": "2026-12-08T22:30:22+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18763,6 +18797,30 @@
       "day_brt": "2026-12-08",
       "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Curiosity’s Close-up of... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Curiosity’s Close-up of Crystal Forms on ‘Nazca’ PIA26808 Credits: NASA/JPL-Caltech/MSSS Image Addition Date: 12/08/2026 Downloads Curiosity’s Close-up of Crystal Forms on ‘Nazca’ JPEG (5.65 MB) PIA26808 Figure A JPEG (5.64 MB) Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov.",
       "queued_ts": 1796767632
+    },
+    {
+      "fp": "a04d164f29a6daa26c37bdd9",
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T05:05:00+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1796799131
+    },
+    {
+      "fp": "046060605d6992a5bf83e961",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T05:01:00+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Hunting for Hidden Fires in... Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 7 min read Hunting for Hidden Fires in the Amazon Image of the Day for December 9, 2026 NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "queued_ts": 1796799131
     }
   ],
   "digests_sent": {
@@ -19614,6 +19672,10 @@
       "2f7a95728c7b0d32bc720877": true,
       "ca39f1fb76a2ef59d9b64e4f": true,
       "055051547fc6023a756458da": true
+    },
+    "2026-12-09": {
+      "a04d164f29a6daa26c37bdd9": true,
+      "046060605d6992a5bf83e961": true
     }
   }
 }
