@@ -16959,6 +16959,110 @@
       "score": 0.0,
       "published_utc": "2026-12-08T22:30:22+00:00",
       "note": "not_today"
+    },
+    "a96cced862f89f5785400e39": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T20:41:16+00:00"
+    },
+    "db67f48878684508aba1b394": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T19:47:42+00:00"
+    },
+    "8326a766b5e235a511bb0afd": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T19:46:11+00:00"
+    },
+    "aa8c742a40163a8160d2f7e6": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T19:26:45+00:00"
+    },
+    "1e6c169e779848d0076b753f": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "A Colorful View from the International Space Station",
+      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T18:50:48+00:00"
+    },
+    "97d8c5b61dde30546d02337d": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T17:30:08+00:00"
+    },
+    "ea34e8350cb4084a9af38088": {
+      "ts": 1796853094,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Europa Clipper Captures Crescent Earth",
+      "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T17:29:13+00:00"
+    },
+    "e2c88ae48980a09cf549867a": {
+      "ts": 1796853095,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+      "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+      "score": 4.0,
+      "published_utc": "2026-12-09T17:28:00+00:00"
+    },
+    "ab2e9c5f3058d36893481741": {
+      "ts": 1796853097,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-09T21:03:22+00:00"
+    },
+    "d5a6c213b059444793b0f9ea": {
+      "ts": 1796853097,
+      "source": "Space.com",
+      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
+      "score": 2.8,
+      "published_utc": "2026-12-09T19:00:00+00:00"
+    },
+    "98c2f3b53a7dbf34d800ed81": {
+      "ts": 1796853097,
+      "source": "Space.com",
+      "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+      "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+      "score": 2.8,
+      "published_utc": "2026-12-09T17:00:00+00:00"
+    },
+    "afe7a4f783c1e6137f1e1ff6": {
+      "ts": 1796853098,
+      "source": "Space.com",
+      "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+      "link": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "score": 2.8,
+      "published_utc": "2026-12-09T13:00:00+00:00"
+    },
+    "87e564d9911e662238fe84d5": {
+      "ts": 1796853098,
+      "source": "Space.com",
+      "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
+      "link": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
+      "score": 2.8,
+      "published_utc": "2026-12-09T12:55:11+00:00"
     }
   },
   "digest_queue": [
@@ -18821,6 +18925,102 @@
       "day_brt": "2026-12-09",
       "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Hunting for Hidden Fires in... Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 7 min read Hunting for Hidden Fires in the Amazon Image of the Day for December 9, 2026 NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
       "queued_ts": 1796799131
+    },
+    {
+      "fp": "a96cced862f89f5785400e39",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T20:41:16+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): 5 min read NASA Upgrades Weather Models for Weeks, Months Ahead James Riordon Senior Science Writer Dec 09, 2026 Article Contents Simulation upgrade Putting models to work Monthly precipitation (top) and temperature (bottom) outlooks for North America from December 2026 through February 2027. NASA scientists created the maps in December 2026 with S2S version 3 simulation runs.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "db67f48878684508aba1b394",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T19:47:42+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): 3 min read NASA Invites Media to Artemis III Short Stack Tanking Test Lauren E. Low Dec 09, 2026 MEDIA ADVISORY M26-091 NASA Headquarters Kennedy Space Center The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Monday, Oct.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "8326a766b5e235a511bb0afd",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T19:46:11+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): 5 min read NASA’s Chandra Confirms Record-Breaking Black Hole Pair Megan Watzke Dec 09, 2026 Article X-ray: NASA/CXC/SAO/D. of Arizona; Illustration: NASA/CXC/SAO/M.Weiss; Image Processing: NASA/CXC/SAO/N.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "aa8c742a40163a8160d2f7e6",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T19:26:45+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): 5 Min Read Texas A&M University Opens Space Institute Near NASA Johnson The Texas A&M University Space Institute at Exploration Park on its opening day, Nov. Credits: NASA/James Blair Sumer Loggins Dec 09, 2026 Article The future of space exploration is taking shape in Houston.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "1e6c169e779848d0076b753f",
+      "title": "A Colorful View from the International Space Station",
+      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T18:50:48+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): 1 min read A Colorful View from the International Space Station HQ Web Team Dec 09, 2026 Image Article NASA/Luke Delaney The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "97d8c5b61dde30546d02337d",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T17:30:08+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Europa Clipper NASA’s Europa Clipper... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope PIA26825 Credits: R.DeColibus/B.Buratti, NASA/JPL-Caltech/Palomar Observatory Image Addition Date: 12/09/2026 Downloads PIA26825 Animation MP4 (1.96 MB) Description NASA’s Europa Clipper was spotted after its Dec.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "ea34e8350cb4084a9af38088",
+      "title": "NASA’s Europa Clipper Captures Crescent Earth",
+      "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T17:29:13+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal NASA’s Europa Clipper... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read NASA’s Europa Clipper Captures Crescent Earth PIA26822 Credits: NASA/JPL-Caltech Image Addition Date: 12/09/2026 Downloads NASA’s Europa Clipper Captures Crescent Earth JPEG (13.21 KB) Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec.",
+      "queued_ts": 1796853099
+    },
+    {
+      "fp": "e2c88ae48980a09cf549867a",
+      "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+      "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-09T17:28:00+00:00",
+      "day_brt": "2026-12-09",
+      "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal NASA’s Europa Clipper... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read NASA’s Europa Clipper Captures Earth in Infrared During Flyby PIA26821 Credits: NASA/JPL-Caltech/ASU Image Addition Date: 12/09/2026 Downloads NASA’s Europa Clipper Captures Earth in Infrared During Flyby PNG (736.92 KB) Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec.",
+      "queued_ts": 1796853099
     }
   ],
   "digests_sent": {
@@ -19675,7 +19875,10 @@
     },
     "2026-12-09": {
       "a04d164f29a6daa26c37bdd9": true,
-      "046060605d6992a5bf83e961": true
+      "046060605d6992a5bf83e961": true,
+      "a96cced862f89f5785400e39": true,
+      "db67f48878684508aba1b394": true,
+      "8326a766b5e235a511bb0afd": true
     }
   }
 }
