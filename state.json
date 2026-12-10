@@ -18934,18 +18934,6 @@
       "day_brt": "2026-12-08",
       "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Curiosity’s Close-up of... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Curiosity’s Close-up of Crystal Forms on ‘Nazca’ PIA26808 Credits: NASA/JPL-Caltech/MSSS Image Addition Date: 12/08/2026 Downloads Curiosity’s Close-up of Crystal Forms on ‘Nazca’ JPEG (5.65 MB) PIA26808 Figure A JPEG (5.64 MB) Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov.",
       "queued_ts": 1796767632
-    },
-    {
-      "fp": "134706fa93bfb3b40ec36878",
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-10T05:05:00+00:00",
-      "day_brt": "2026-12-10",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1796896898
     }
   ],
   "digests_sent": {
@@ -19748,6 +19736,9 @@
     },
     "2026-12-09": {
       "night": true
+    },
+    "2026-12-10": {
+      "morning": true
     }
   },
   "sent_updates": {
