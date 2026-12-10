@@ -17079,6 +17079,23 @@
       "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
       "score": 2.8,
       "published_utc": "2026-12-09T17:00:00+00:00"
+    },
+    "134706fa93bfb3b40ec36878": {
+      "ts": 1796896895,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "score": 4.0,
+      "published_utc": "2026-12-10T05:05:00+00:00"
+    },
+    "627b6ef80c569c1c093fb198": {
+      "ts": 1796896896,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+      "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+      "score": 0.0,
+      "published_utc": "2026-12-10T02:03:43+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -18917,6 +18934,18 @@
       "day_brt": "2026-12-08",
       "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Curiosity’s Close-up of... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Curiosity’s Close-up of Crystal Forms on ‘Nazca’ PIA26808 Credits: NASA/JPL-Caltech/MSSS Image Addition Date: 12/08/2026 Downloads Curiosity’s Close-up of Crystal Forms on ‘Nazca’ JPEG (5.65 MB) PIA26808 Figure A JPEG (5.64 MB) Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov.",
       "queued_ts": 1796767632
+    },
+    {
+      "fp": "134706fa93bfb3b40ec36878",
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-10T05:05:00+00:00",
+      "day_brt": "2026-12-10",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1796896898
     }
   ],
   "digests_sent": {
@@ -19722,30 +19751,6 @@
     }
   },
   "sent_updates": {
-    "2026-11-30": {
-      "dcf6d4d4c85f2a68e45aed35": true,
-      "186a124cf8134911e4441ef7": true
-    },
-    "2026-12-01": {
-      "b58bd271152c0894cca41b7c": true,
-      "9876cd192ac7e1d6c3ac4391": true,
-      "1aeb81a11549826a311d189b": true,
-      "5f075550aa79a51ef50666bf": true
-    },
-    "2026-12-02": {
-      "82711b5f66ffe0559e3b9039": true,
-      "33f4e5e379b3f83cee095cdf": true,
-      "e4b4765be47af8ecc9d61565": true
-    },
-    "2026-12-03": {
-      "d23ee759b6ffbb9fe770323f": true,
-      "7a9e11ea07b6c9b5009ff8fc": true,
-      "ba8375bd75bf1253705f3a89": true,
-      "52b0d5fd8fcf7072acf6fcff": true,
-      "0e45e4050e52cabf5db876e1": true,
-      "a1852482dc45bc3157cc74b7": true,
-      "9acc943a10cdf44458aa9800": true
-    },
     "2026-12-04": {
       "09fd477c25428deafe33e3ea": true,
       "da02dda3a4a0143ea93aacc4": true,
@@ -19779,6 +19784,9 @@
       "db67f48878684508aba1b394": true,
       "8326a766b5e235a511bb0afd": true,
       "a593630c2f85461e388e76fb": true
+    },
+    "2026-12-10": {
+      "134706fa93bfb3b40ec36878": true
     }
   }
 }
