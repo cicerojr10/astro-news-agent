@@ -17096,6 +17096,42 @@
       "score": 0.0,
       "published_utc": "2026-12-10T02:03:43+00:00",
       "note": "not_today"
+    },
+    "9ebd9c04657a03ff090d749f": {
+      "ts": 1796958998,
+      "source": "Spaceflight Now",
+      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+      "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+      "score": 0.0,
+      "published_utc": "2026-12-11T02:11:23+00:00",
+      "note": "not_today"
+    },
+    "9f1e81f7634f6c64cfc746cd": {
+      "ts": 1796958999,
+      "source": "Space.com",
+      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+      "score": 0.0,
+      "published_utc": "2026-12-10T21:46:26+00:00",
+      "note": "not_today"
+    },
+    "5b8a980dfe24e7f78ef2fcba": {
+      "ts": 1796958999,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
+      "score": 0.0,
+      "published_utc": "2026-12-10T21:46:02+00:00",
+      "note": "not_today"
+    },
+    "8ea3435641e49c9b774dd8ad": {
+      "ts": 1796958999,
+      "source": "Space.com",
+      "title": "'Galileo' the Musical: Neil deGrasse Tyson says 'I wept' during emotional telescope scene",
+      "link": "https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene",
+      "score": 0.0,
+      "published_utc": "2026-12-10T21:00:00+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
