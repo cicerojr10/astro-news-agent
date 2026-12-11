@@ -17141,6 +17141,14 @@
       "score": 0.0,
       "published_utc": "2026-12-11T01:46:57+00:00",
       "note": "not_today"
+    },
+    "279977dd8895db64a7a75064": {
+      "ts": 1796990195,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "score": 4.0,
+      "published_utc": "2026-12-11T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -19784,6 +19792,9 @@
     },
     "2026-12-10": {
       "morning": true
+    },
+    "2026-12-11": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -19823,6 +19834,9 @@
     },
     "2026-12-10": {
       "134706fa93bfb3b40ec36878": true
+    },
+    "2026-12-11": {
+      "279977dd8895db64a7a75064": true
     }
   }
 }
