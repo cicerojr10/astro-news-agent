@@ -17149,6 +17149,47 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
       "score": 4.0,
       "published_utc": "2026-12-11T05:05:00+00:00"
+    },
+    "a014d2937238adc4b6cd8ed7": {
+      "ts": 1797017932,
+      "source": "Spaceflight Now",
+      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
+      "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+      "score": 0.0,
+      "published_utc": "2026-12-10T02:03:43+00:00",
+      "note": "not_today"
+    },
+    "100fef407210fe3e9b9d9771": {
+      "ts": 1797017933,
+      "source": "NASASpaceflight",
+      "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+      "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+      "score": 3.6,
+      "published_utc": "2026-12-11T13:32:43+00:00"
+    },
+    "98e97931b5d8fb64a8fecb8c": {
+      "ts": 1797017933,
+      "source": "Space.com",
+      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
+      "score": 2.8,
+      "published_utc": "2026-12-11T19:00:00+00:00"
+    },
+    "b868d804800f979c7790b069": {
+      "ts": 1797017933,
+      "source": "Space.com",
+      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
+      "link": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+      "score": 2.8,
+      "published_utc": "2026-12-11T15:33:42+00:00"
+    },
+    "1dcf5b06f8a5df424de741fe": {
+      "ts": 1797017933,
+      "source": "Space.com",
+      "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+      "score": 2.8,
+      "published_utc": "2026-12-11T14:21:20+00:00"
     }
   },
   "digest_queue": [
@@ -18987,6 +19028,18 @@
       "day_brt": "2026-12-08",
       "resumo_pt": "Resumo (PT-BR): Photojournal Navigation Science Photojournal Curiosity’s Close-up of... Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About 2 Min Read Curiosity’s Close-up of Crystal Forms on ‘Nazca’ PIA26808 Credits: NASA/JPL-Caltech/MSSS Image Addition Date: 12/08/2026 Downloads Curiosity’s Close-up of Crystal Forms on ‘Nazca’ JPEG (5.65 MB) PIA26808 Figure A JPEG (5.64 MB) Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov.",
       "queued_ts": 1796767632
+    },
+    {
+      "fp": "100fef407210fe3e9b9d9771",
+      "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+      "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-11T13:32:43+00:00",
+      "day_brt": "2026-12-11",
+      "resumo_pt": "Resumo (PT-BR): BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities by Martijn Luinstra December 11, 2026 written by Martijn Luinstra December 11, 2026 2 Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission separated on Dec. The mission results from a collaboration between the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA), which each operate one of the orbiters.",
+      "queued_ts": 1797017934
     }
   ],
   "digests_sent": {
@@ -19836,7 +19889,8 @@
       "134706fa93bfb3b40ec36878": true
     },
     "2026-12-11": {
-      "279977dd8895db64a7a75064": true
+      "279977dd8895db64a7a75064": true,
+      "100fef407210fe3e9b9d9771": true
     }
   }
 }
