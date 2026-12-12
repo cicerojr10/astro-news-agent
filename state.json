@@ -17190,6 +17190,15 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
       "score": 2.8,
       "published_utc": "2026-12-11T14:21:20+00:00"
+    },
+    "919e0be483c7a1b8e33d1bb8": {
+      "ts": 1797047288,
+      "source": "NASA Breaking News",
+      "title": "Historical Wind Tunnel Gallery",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "score": 0.0,
+      "published_utc": "2026-12-11T19:22:28+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
