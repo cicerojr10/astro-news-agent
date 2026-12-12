@@ -17199,6 +17199,14 @@
       "score": 0.0,
       "published_utc": "2026-12-11T19:22:28+00:00",
       "note": "not_today"
+    },
+    "c17451bc30e69fa43068674f": {
+      "ts": 1797070604,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "score": 4.0,
+      "published_utc": "2026-12-12T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -19049,6 +19057,18 @@
       "day_brt": "2026-12-11",
       "resumo_pt": "Resumo (PT-BR): BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities by Martijn Luinstra December 11, 2026 written by Martijn Luinstra December 11, 2026 2 Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission separated on Dec. The mission results from a collaboration between the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA), which each operate one of the orbiters.",
       "queued_ts": 1797017934
+    },
+    {
+      "fp": "c17451bc30e69fa43068674f",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-12T05:05:00+00:00",
+      "day_brt": "2026-12-12",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1797070606
     }
   ],
   "digests_sent": {
@@ -19900,6 +19920,9 @@
     "2026-12-11": {
       "279977dd8895db64a7a75064": true,
       "100fef407210fe3e9b9d9771": true
+    },
+    "2026-12-12": {
+      "c17451bc30e69fa43068674f": true
     }
   }
 }
