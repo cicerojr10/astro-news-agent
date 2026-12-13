@@ -17207,6 +17207,23 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
       "score": 4.0,
       "published_utc": "2026-12-12T05:05:00+00:00"
+    },
+    "b2fac5c0c8bc37ffae327edf": {
+      "ts": 1797127284,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-12T14:28:24+00:00"
+    },
+    "9a761b22bbc7239b0576c7e4": {
+      "ts": 1797127284,
+      "source": "Space.com",
+      "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+      "score": 0.0,
+      "published_utc": "2026-12-11T14:21:20+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
