@@ -17224,6 +17224,38 @@
       "score": 0.0,
       "published_utc": "2026-12-11T14:21:20+00:00",
       "note": "not_today"
+    },
+    "06660d6fe49af7bed873972e": {
+      "ts": 1797177143,
+      "source": "Spaceflight Now",
+      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+      "score": 3.6,
+      "published_utc": "2026-12-13T12:59:40+00:00"
+    },
+    "3d18df9579524ce760f0b093": {
+      "ts": 1797177144,
+      "source": "NASASpaceflight",
+      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+      "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+      "score": 3.6,
+      "published_utc": "2026-12-13T13:23:52+00:00"
+    },
+    "f68b92fcc831364bd6f93ffe": {
+      "ts": 1797177144,
+      "source": "Space.com",
+      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+      "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
+      "score": 2.8,
+      "published_utc": "2026-12-13T15:00:00+00:00"
+    },
+    "daced995235ae8b29b230b88": {
+      "ts": 1797177145,
+      "source": "Space.com",
+      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+      "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+      "score": 2.8,
+      "published_utc": "2026-12-13T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19074,6 +19106,30 @@
       "day_brt": "2026-12-11",
       "resumo_pt": "Resumo (PT-BR): BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities by Martijn Luinstra December 11, 2026 written by Martijn Luinstra December 11, 2026 2 Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission separated on Dec. The mission results from a collaboration between the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA), which each operate one of the orbiters.",
       "queued_ts": 1797017934
+    },
+    {
+      "fp": "06660d6fe49af7bed873972e",
+      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+      "source": "Spaceflight Now",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-13T12:59:40+00:00",
+      "day_brt": "2026-12-13",
+      "resumo_pt": "Resumo (PT-BR): Starship Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy Houston Harwood December 13, 2026 12:59 p.m. Super Heavy booster emerges from the SpaceX transport barge.",
+      "queued_ts": 1797177146
+    },
+    {
+      "fp": "3d18df9579524ce760f0b093",
+      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+      "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-13T13:23:52+00:00",
+      "day_brt": "2026-12-13",
+      "resumo_pt": "Resumo (PT-BR): Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC by Ryan Weber December 13, 2026 written by Ryan Weber December 13, 2026 2 SpaceX is pushing for Flight 16 to launch before the end of the year, with Ship 43 and Booster 23 having completed engine testing ahead of a current no-earlier-than date of Dec. As Flight 16 preparations continue, Booster 24 has arrived at Kennedy Space Center (KSC) ahead of its eventual launch from LC-39A.",
+      "queued_ts": 1797177146
     }
   ],
   "digests_sent": {
@@ -19931,6 +19987,10 @@
     },
     "2026-12-12": {
       "c17451bc30e69fa43068674f": true
+    },
+    "2026-12-13": {
+      "06660d6fe49af7bed873972e": true,
+      "3d18df9579524ce760f0b093": true
     }
   }
 }
