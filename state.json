@@ -17256,6 +17256,14 @@
       "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
       "score": 2.8,
       "published_utc": "2026-12-13T11:00:00+00:00"
+    },
+    "5a2c956c3d8fec10c49f0c96": {
+      "ts": 1797214387,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-12-14T01:15:02+00:00"
     }
   },
   "digest_queue": [
@@ -19130,6 +19138,18 @@
       "day_brt": "2026-12-13",
       "resumo_pt": "Resumo (PT-BR): Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC by Ryan Weber December 13, 2026 written by Ryan Weber December 13, 2026 2 SpaceX is pushing for Flight 16 to launch before the end of the year, with Ship 43 and Booster 23 having completed engine testing ahead of a current no-earlier-than date of Dec. As Flight 16 preparations continue, Booster 24 has arrived at Kennedy Space Center (KSC) ahead of its eventual launch from LC-39A.",
       "queued_ts": 1797177146
+    },
+    {
+      "fp": "5a2c956c3d8fec10c49f0c96",
+      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "source": "Spaceflight Now",
+      "score": 4.680000000000001,
+      "is_anomaly": false,
+      "published_utc": "2026-12-14T01:15:02+00:00",
+      "day_brt": "2026-12-13",
+      "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets Will Robinson-Smith December 14, 2026 1:15 a.m. A SpaceX Falcon 9 rocket stands in the vertical launch position at Space Launch Complex 4 East at Vandenberg Space Force Base ahead of the launch of the USSF-321 mission.",
+      "queued_ts": 1797214389
     }
   ],
   "digests_sent": {
@@ -19990,7 +20010,8 @@
     },
     "2026-12-13": {
       "06660d6fe49af7bed873972e": true,
-      "3d18df9579524ce760f0b093": true
+      "3d18df9579524ce760f0b093": true,
+      "5a2c956c3d8fec10c49f0c96": true
     }
   }
 }
