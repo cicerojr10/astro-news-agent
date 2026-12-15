@@ -17378,6 +17378,30 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
       "score": 4.0,
       "published_utc": "2026-12-15T05:05:00+00:00"
+    },
+    "a0bce98783783bf677cf1438": {
+      "ts": 1797352027,
+      "source": "NASA Breaking News",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "score": 4.0,
+      "published_utc": "2026-12-15T14:49:30+00:00"
+    },
+    "dd494d394ecdd91db5bd3d4b": {
+      "ts": 1797352027,
+      "source": "NASA Breaking News",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "score": 4.0,
+      "published_utc": "2026-12-15T13:25:33+00:00"
+    },
+    "9ff343eb67166829e36641e3": {
+      "ts": 1797352030,
+      "source": "Space.com",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "link": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "score": 2.8,
+      "published_utc": "2026-12-15T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19276,6 +19300,30 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
       "queued_ts": 1797321846
+    },
+    {
+      "fp": "a0bce98783783bf677cf1438",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-15T14:49:30+00:00",
+      "day_brt": "2026-12-15",
+      "resumo_pt": "Resumo (PT-BR): SVS Home SVS Galleries SVS Search FAQ 2 min read Multimedia: NASA Finds New Structures at Solar System’s Edge Scientific Visualization Studio Lacey Young Dec 15, 2026 Article During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time.",
+      "queued_ts": 1797352031
+    },
+    {
+      "fp": "dd494d394ecdd91db5bd3d4b",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-15T13:25:33+00:00",
+      "day_brt": "2026-12-15",
+      "resumo_pt": "Resumo (PT-BR): Explore Hubble Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space? Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble's Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble's Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs.",
+      "queued_ts": 1797352031
     }
   ],
   "digests_sent": {
@@ -20129,7 +20177,9 @@
       "0c0a2cf48d6e415ca4ada1d2": true
     },
     "2026-12-15": {
-      "f1652c627d27e38ebb4cb260": true
+      "f1652c627d27e38ebb4cb260": true,
+      "a0bce98783783bf677cf1438": true,
+      "dd494d394ecdd91db5bd3d4b": true
     }
   }
 }
