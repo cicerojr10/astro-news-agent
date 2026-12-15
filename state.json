@@ -17402,6 +17402,22 @@
       "link": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
       "score": 2.8,
       "published_utc": "2026-12-15T11:00:00+00:00"
+    },
+    "e6ce2e71003e9f7317891ee4": {
+      "ts": 1797362698,
+      "source": "NASA Breaking News",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "score": 4.0,
+      "published_utc": "2026-12-15T18:21:41+00:00"
+    },
+    "51efbcd539d803f3d8b344d1": {
+      "ts": 1797362698,
+      "source": "NASA Breaking News",
+      "title": "Great Egret at NASA Kennedy",
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "score": 4.0,
+      "published_utc": "2026-12-15T16:32:13+00:00"
     }
   },
   "digest_queue": [
@@ -19324,6 +19340,30 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): Explore Hubble Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space? Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble's Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble's Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs.",
       "queued_ts": 1797352031
+    },
+    {
+      "fp": "e6ce2e71003e9f7317891ee4",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-15T18:21:41+00:00",
+      "day_brt": "2026-12-15",
+      "resumo_pt": "Resumo (PT-BR): 2 min read NASA Sets Coverage for Crew-13 Dragon Space Station Relocation Lauren E. Low Dec 15, 2026 MEDIA ADVISORY M26-092 NASA Headquarters A SpaceX Dragon spacecraft backs away from the International Space Station during NASA’s most recent crewed port relocation on May 2, 2024.",
+      "queued_ts": 1797362703
+    },
+    {
+      "fp": "51efbcd539d803f3d8b344d1",
+      "title": "Great Egret at NASA Kennedy",
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-15T16:32:13+00:00",
+      "day_brt": "2026-12-15",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
+      "queued_ts": 1797362703
     }
   ],
   "digests_sent": {
@@ -20179,7 +20219,9 @@
     "2026-12-15": {
       "f1652c627d27e38ebb4cb260": true,
       "a0bce98783783bf677cf1438": true,
-      "dd494d394ecdd91db5bd3d4b": true
+      "dd494d394ecdd91db5bd3d4b": true,
+      "e6ce2e71003e9f7317891ee4": true,
+      "51efbcd539d803f3d8b344d1": true
     }
   }
 }
