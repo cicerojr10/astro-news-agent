@@ -17517,6 +17517,14 @@
       "link": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
       "score": 2.8,
       "published_utc": "2026-12-16T11:00:00+00:00"
+    },
+    "cf5d4bc81af9f30b52e46cf2": {
+      "ts": 1797451515,
+      "source": "NASA Breaking News",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "score": 4.0,
+      "published_utc": "2026-12-16T18:53:01+00:00"
     }
   },
   "digest_queue": [
@@ -19523,6 +19531,18 @@
       "day_brt": "2026-12-16",
       "resumo_pt": "Resumo (PT-BR): Explore Hubble Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space? Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble's Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble's Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs.",
       "queued_ts": 1797448435
+    },
+    {
+      "fp": "cf5d4bc81af9f30b52e46cf2",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-16T18:53:01+00:00",
+      "day_brt": "2026-12-16",
+      "resumo_pt": "Resumo (PT-BR): SVS Home SVS Galleries SVS Search FAQ 1 min read EIC: BioSCape – Tracking Biodiversity Using NASA Satellites Scientific Visualization Studio Elizabeth Wilk Dec 16, 2026 Article Keywords: Biodiversity Earth Information Center Hyperwall Show downloads Downloads EIC_BIOSCAPE_3MIN_V7_LowRes.mp4 (Original) MP4 BIOSCAPE_3MIN_V7.mp4 MP4 BIOSCAPE_STILLImage.png PNG 7680 × 2160 BIOSCAPE_3MIN_V7.srt X-SUBRIP To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Adapted from Fishwater Films' The Spectrum of Life for NASA's Earth Information Center, this short documentary features NASA's BioSCape campaign. BioSCape is NASA's first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems.",
+      "queued_ts": 1797451516
     }
   ],
   "digests_sent": {
@@ -20387,7 +20407,8 @@
       "a1007c0db8e726277a39e0b2": true,
       "4591c897f6498472603b1b0b": true,
       "87f579fa5ef075bdac71cd9d": true,
-      "e61a200dab71070bbe130af0": true
+      "e61a200dab71070bbe130af0": true,
+      "cf5d4bc81af9f30b52e46cf2": true
     }
   }
 }
