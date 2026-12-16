@@ -17461,6 +17461,62 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
       "score": 4.0,
       "published_utc": "2026-12-16T05:01:00+00:00"
+    },
+    "4591c897f6498472603b1b0b": {
+      "ts": 1797448430,
+      "source": "NASA Breaking News",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "score": 4.0,
+      "published_utc": "2026-12-16T16:00:54+00:00"
+    },
+    "87f579fa5ef075bdac71cd9d": {
+      "ts": 1797448430,
+      "source": "NASA Breaking News",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "score": 4.0,
+      "published_utc": "2026-12-16T13:16:11+00:00"
+    },
+    "e61a200dab71070bbe130af0": {
+      "ts": 1797448430,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "score": 4.0,
+      "published_utc": "2026-12-16T13:06:22+00:00"
+    },
+    "3a85517c1326a6d60b5d0fff": {
+      "ts": 1797448433,
+      "source": "Space.com",
+      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+      "score": 2.8,
+      "published_utc": "2026-12-16T18:25:37+00:00"
+    },
+    "9e3fd972ef70e2a66900ac51": {
+      "ts": 1797448433,
+      "source": "Space.com",
+      "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
+      "link": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
+      "score": 2.8,
+      "published_utc": "2026-12-16T18:00:00+00:00"
+    },
+    "b7fdfda5c9af26180db0eec3": {
+      "ts": 1797448433,
+      "source": "Space.com",
+      "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+      "link": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+      "score": 2.8,
+      "published_utc": "2026-12-16T13:00:00+00:00"
+    },
+    "f0e07d24210e215e4f34293d": {
+      "ts": 1797448433,
+      "source": "Space.com",
+      "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+      "score": 2.8,
+      "published_utc": "2026-12-16T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19431,6 +19487,42 @@
       "day_brt": "2026-12-16",
       "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Aqua Satellite Eyes Punjab Fires Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 4 min read Aqua Satellite Eyes Punjab Fires Image of the Day for December 16, 2026 The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India. NASA Earth Observatory Dec 16, 2026 Article View more Images of the Day: Dec 15, 2026 Instruments: Aqua — MODIS Topics: Agriculture Air Quality Wildfires Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December.",
       "queued_ts": 1797411440
+    },
+    {
+      "fp": "4591c897f6498472603b1b0b",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-16T16:00:54+00:00",
+      "day_brt": "2026-12-16",
+      "resumo_pt": "Resumo (PT-BR): 6 min read Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt Christian Elliott Dec 16, 2026 Article Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth.",
+      "queued_ts": 1797448435
+    },
+    {
+      "fp": "87f579fa5ef075bdac71cd9d",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-16T13:16:11+00:00",
+      "day_brt": "2026-12-16",
+      "resumo_pt": "Resumo (PT-BR): 3 min read Contractor to Civil Servant: NASA Welcomes Micah Jones Bo Black Communications Strategist Dec 16, 2026 Article Micah Jones, lead mechanical engineering technician at NASA’s Stennis Space Center near Bay St. Louis, Mississippi, poses for a photograph at the E-1 Test Stand on Nov.",
+      "queued_ts": 1797448435
+    },
+    {
+      "fp": "e61a200dab71070bbe130af0",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-16T13:06:22+00:00",
+      "day_brt": "2026-12-16",
+      "resumo_pt": "Resumo (PT-BR): Explore Hubble Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space? Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble's Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble's Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs.",
+      "queued_ts": 1797448435
     }
   ],
   "digests_sent": {
@@ -20292,7 +20384,10 @@
     },
     "2026-12-16": {
       "3f5d5181090f39508995d4a4": true,
-      "a1007c0db8e726277a39e0b2": true
+      "a1007c0db8e726277a39e0b2": true,
+      "4591c897f6498472603b1b0b": true,
+      "87f579fa5ef075bdac71cd9d": true,
+      "e61a200dab71070bbe130af0": true
     }
   }
 }
