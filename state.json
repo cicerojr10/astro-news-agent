@@ -17418,6 +17418,33 @@
       "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
       "score": 4.0,
       "published_utc": "2026-12-15T16:32:13+00:00"
+    },
+    "42fa5cf09f0179e10f3c1dec": {
+      "ts": 1797396777,
+      "source": "NASA Breaking News",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "score": 0.0,
+      "published_utc": "2026-12-16T00:30:35+00:00",
+      "note": "not_today"
+    },
+    "346e517e28d472336a29ef2c": {
+      "ts": 1797396778,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+      "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+      "score": 0.0,
+      "published_utc": "2026-12-16T00:39:49+00:00",
+      "note": "not_today"
+    },
+    "ac23183608cee6dd67c78c7b": {
+      "ts": 1797396779,
+      "source": "Space.com",
+      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+      "link": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+      "score": 0.0,
+      "published_utc": "2026-12-15T22:00:00+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
