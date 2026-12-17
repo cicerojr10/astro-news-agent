@@ -17590,6 +17590,14 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
       "score": 2.8,
       "published_utc": "2026-12-17T06:38:48+00:00"
+    },
+    "33c1e54f474db17a9e0ea707": {
+      "ts": 1797526723,
+      "source": "NASA Breaking News",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "score": 4.0,
+      "published_utc": "2026-12-17T16:52:46+00:00"
     }
   },
   "digest_queue": [
@@ -19536,6 +19544,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "33c1e54f474db17a9e0ea707",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-17T16:52:46+00:00",
+      "day_brt": "2026-12-17",
+      "resumo_pt": "Resumo (PT-BR): 3 Min Read NASA Updates Exploration Architecture to Align with Space Policy Artist's illustration of three astronauts on the lunar surface. One collects geology samples; one plants and salutes the U.S.",
+      "queued_ts": 1797526726
     }
   ],
   "digests_sent": {
@@ -20413,7 +20433,8 @@
     },
     "2026-12-17": {
       "89688f479b16b6de660a27a9": true,
-      "8070868cae74d2bf33ad56e2": true
+      "8070868cae74d2bf33ad56e2": true,
+      "33c1e54f474db17a9e0ea707": true
     }
   }
 }
