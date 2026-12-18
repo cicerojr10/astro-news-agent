@@ -17646,6 +17646,32 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
       "score": 2.8,
       "published_utc": "2026-12-18T00:04:09+00:00"
+    },
+    "5712409ba15f8780e78a8647": {
+      "ts": 1797578060,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T05:05:00+00:00"
+    },
+    "4b071acea7e70164496b9d6d": {
+      "ts": 1797578061,
+      "source": "Spaceflight Now",
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "score": 0.0,
+      "published_utc": "2026-12-18T02:17:01+00:00",
+      "note": "not_today"
+    },
+    "47c0a5f0d0a8f5f31ce07ca0": {
+      "ts": 1797578061,
+      "source": "Spaceflight Now",
+      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
+      "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+      "score": 0.0,
+      "published_utc": "2026-12-17T22:42:01+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -19592,6 +19618,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "5712409ba15f8780e78a8647",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T05:05:00+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1797578062
     }
   ],
   "digests_sent": {
@@ -20416,27 +20454,6 @@
     }
   },
   "sent_updates": {
-    "2026-12-08": {
-      "9223a2a65ebdb9d4b428837a": true,
-      "2f7a95728c7b0d32bc720877": true,
-      "ca39f1fb76a2ef59d9b64e4f": true,
-      "055051547fc6023a756458da": true
-    },
-    "2026-12-09": {
-      "a04d164f29a6daa26c37bdd9": true,
-      "046060605d6992a5bf83e961": true,
-      "a96cced862f89f5785400e39": true,
-      "db67f48878684508aba1b394": true,
-      "8326a766b5e235a511bb0afd": true,
-      "a593630c2f85461e388e76fb": true
-    },
-    "2026-12-10": {
-      "134706fa93bfb3b40ec36878": true
-    },
-    "2026-12-11": {
-      "279977dd8895db64a7a75064": true,
-      "100fef407210fe3e9b9d9771": true
-    },
     "2026-12-12": {
       "c17451bc30e69fa43068674f": true
     },
@@ -20475,6 +20492,9 @@
       "d45507231024f296d0103678": true,
       "c0c300629eabaab8d685cd40": true,
       "eb9fae60ac134e09326df9c6": true
+    },
+    "2026-12-18": {
+      "5712409ba15f8780e78a8647": true
     }
   }
 }
