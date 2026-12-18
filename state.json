@@ -17680,6 +17680,62 @@
       "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
       "score": 4.0,
       "published_utc": "2026-12-18T13:00:00+00:00"
+    },
+    "beffb22afe0e9023a046daa1": {
+      "ts": 1797618538,
+      "source": "NASA Breaking News",
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T17:10:13+00:00"
+    },
+    "4bb59dc6bd79f21d3a7c39c3": {
+      "ts": 1797618538,
+      "source": "NASA Breaking News",
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T16:00:00+00:00"
+    },
+    "bc6171411736b7f41353a8c8": {
+      "ts": 1797618538,
+      "source": "NASA Breaking News",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T15:27:54+00:00"
+    },
+    "ddf0323cb854d4021a23a97a": {
+      "ts": 1797618539,
+      "source": "NASA Breaking News",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T15:26:35+00:00"
+    },
+    "8cd537acf6803b2c5f711e90": {
+      "ts": 1797618539,
+      "source": "NASA Breaking News",
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "score": 10.0,
+      "published_utc": "2026-12-18T15:22:33+00:00"
+    },
+    "8ba22e1c955753a1cfdcab8d": {
+      "ts": 1797618540,
+      "source": "NASA Breaking News",
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T15:22:12+00:00"
+    },
+    "8953de2513a5985a3dda54be": {
+      "ts": 1797618541,
+      "source": "Space.com",
+      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
+      "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
+      "score": 2.8,
+      "published_utc": "2026-12-18T14:00:02+00:00"
     }
   },
   "digest_queue": [
@@ -19626,6 +19682,78 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "8cd537acf6803b2c5f711e90",
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "source": "NASA Breaking News",
+      "score": 10.0,
+      "is_anomaly": true,
+      "published_utc": "2026-12-18T15:22:33+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 3 min read A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH] Loura Hall Dec 18, 2026 Article Artist illustration depicting a futuristic concept of a revolutionary approach to interplanetary space travel: A multi-use physiologic suite for Studying Torpor in Animals for Space-health in Humans [STASH] Ryan Sprenger Ryan Sprenger Fauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space.",
+      "queued_ts": 1797618545
+    },
+    {
+      "fp": "beffb22afe0e9023a046daa1",
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T17:10:13+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Space Station Festivities HQ Web Team Dec 18, 2026 Image Article NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec.",
+      "queued_ts": 1797618545
+    },
+    {
+      "fp": "4bb59dc6bd79f21d3a7c39c3",
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T16:00:00+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): SVS Home SVS Galleries SVS Search FAQ 1 min read EIC: Earth Science Technology Office Elizabeth Wilk Scientific Visualization Studio Dec 18, 2026 Article Keywords: Earth Information Center Hyperwall Show downloads Downloads ESTO_Still2.png (Original) PNG 7680 × 2160 ESTO_FINAL.mp4 MP4 ESTO_FINAL_Medium.mp4 MP4 ESTO_FINAL_Low.mp4 MP4 ESTO_FINAL.en_US.srt X-SUBRIP To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Full 8K resolution. Music Credit: “Nebula” by Benjamin Dohery [PRS]; Chappell; Universal Production Music “Temporal Timings” by Lee John Gretton [PRS]; Freshworx; Universal Production Music “Kinetic Worlds” by Jay Price [PRS]; Sketch Music; Universal Production Music Pretty Rocks Landslide courtesy of the National Park Service.",
+      "queued_ts": 1797618545
+    },
+    {
+      "fp": "bc6171411736b7f41353a8c8",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T15:27:54+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 3 min read Venus Atmosphere and Cloud Particle Sample Return for Astrobiology Loura Hall Dec 18, 2026 Article Contents Background and Motivation Goals and Objectives Methodology Relevance and Significance Artist illustration depicting a futuristic concept of Venus Atmosphere and Cloud Particle Sample Return for Astrobiology Christopher Carr Christopher Carr Georgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature.",
+      "queued_ts": 1797618545
+    },
+    {
+      "fp": "ddf0323cb854d4021a23a97a",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T15:26:35+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 3 min read The Ribbon: Structure Free Sail for Solar Polar Observation Loura Hall Dec 18, 2026 Article Artist illustration depicting a futuristic concept of the Ribbon: Structure Free Sail for Solar Polar Observation Gyula Greschik Gyula Greschik TentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical construction has been defined, operational stability bas been verified, performance and mission characteristics have been summarily probed, simulation tool development has begun, and new capabilities potentially enabled by advanced optics have been discovered) are addressed, with the underlying assumptions and associated risks thoroughly evaluated.",
+      "queued_ts": 1797618545
+    },
+    {
+      "fp": "8ba22e1c955753a1cfdcab8d",
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T15:22:12+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 3 min read Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice Loura Hall Dec 18, 2026 Article Artist illustration depicting a futuristic concept of Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice Jan Spacek Jan Spacek Foundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires a linear polymer with a repeating charge to manage genetic information.",
+      "queued_ts": 1797618545
     }
   ],
   "digests_sent": {
@@ -20494,7 +20622,10 @@
     },
     "2026-12-18": {
       "5712409ba15f8780e78a8647": true,
-      "c1d0e570059cff7e1230f06c": true
+      "c1d0e570059cff7e1230f06c": true,
+      "8cd537acf6803b2c5f711e90": true,
+      "beffb22afe0e9023a046daa1": true,
+      "4bb59dc6bd79f21d3a7c39c3": true
     }
   }
 }
