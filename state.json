@@ -17606,6 +17606,46 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
       "score": 2.8,
       "published_utc": "2026-12-17T17:29:07+00:00"
+    },
+    "eb9fae60ac134e09326df9c6": {
+      "ts": 1797558123,
+      "source": "NASA Breaking News",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "score": 4.0,
+      "published_utc": "2026-12-17T22:05:52+00:00"
+    },
+    "c0c300629eabaab8d685cd40": {
+      "ts": 1797558124,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+      "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-12-17T22:42:01+00:00"
+    },
+    "d45507231024f296d0103678": {
+      "ts": 1797558125,
+      "source": "NASASpaceflight",
+      "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+      "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+      "score": 6.3,
+      "published_utc": "2026-12-17T22:29:45+00:00"
+    },
+    "80011a67eb7ad384bdb351ac": {
+      "ts": 1797558125,
+      "source": "NASASpaceflight",
+      "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+      "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+      "score": 3.6,
+      "published_utc": "2026-12-17T19:47:35+00:00"
+    },
+    "248b00a896e0cbb1b81bab40": {
+      "ts": 1797558126,
+      "source": "Space.com",
+      "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "score": 2.8,
+      "published_utc": "2026-12-18T00:04:09+00:00"
     }
   },
   "digest_queue": [
@@ -19552,18 +19592,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "33c1e54f474db17a9e0ea707",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-17T16:52:46+00:00",
-      "day_brt": "2026-12-17",
-      "resumo_pt": "Resumo (PT-BR): 3 Min Read NASA Updates Exploration Architecture to Align with Space Policy Artist's illustration of three astronauts on the lunar surface. One collects geology samples; one plants and salutes the U.S.",
-      "queued_ts": 1797526726
     }
   ],
   "digests_sent": {
@@ -20383,7 +20411,8 @@
       "night": true
     },
     "2026-12-17": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
@@ -20442,7 +20471,10 @@
     "2026-12-17": {
       "89688f479b16b6de660a27a9": true,
       "8070868cae74d2bf33ad56e2": true,
-      "33c1e54f474db17a9e0ea707": true
+      "33c1e54f474db17a9e0ea707": true,
+      "d45507231024f296d0103678": true,
+      "c0c300629eabaab8d685cd40": true,
+      "eb9fae60ac134e09326df9c6": true
     }
   }
 }
