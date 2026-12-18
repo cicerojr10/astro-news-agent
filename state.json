@@ -17672,6 +17672,14 @@
       "score": 0.0,
       "published_utc": "2026-12-17T22:42:01+00:00",
       "note": "not_today"
+    },
+    "c1d0e570059cff7e1230f06c": {
+      "ts": 1797601986,
+      "source": "NASA Breaking News",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T13:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19618,18 +19626,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "5712409ba15f8780e78a8647",
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-18T05:05:00+00:00",
-      "day_brt": "2026-12-18",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1797578062
     }
   ],
   "digests_sent": {
@@ -20451,6 +20447,9 @@
     "2026-12-17": {
       "morning": true,
       "night": true
+    },
+    "2026-12-18": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -20494,7 +20493,8 @@
       "eb9fae60ac134e09326df9c6": true
     },
     "2026-12-18": {
-      "5712409ba15f8780e78a8647": true
+      "5712409ba15f8780e78a8647": true,
+      "c1d0e570059cff7e1230f06c": true
     }
   }
 }
