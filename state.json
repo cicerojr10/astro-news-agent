@@ -17736,6 +17736,46 @@
       "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
       "score": 2.8,
       "published_utc": "2026-12-18T14:00:02+00:00"
+    },
+    "e7b121750425e2166a32e0b6": {
+      "ts": 1797632188,
+      "source": "NASA Breaking News",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T20:21:49+00:00"
+    },
+    "869a55248ba598e384217793": {
+      "ts": 1797632188,
+      "source": "NASA Breaking News",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "score": 4.0,
+      "published_utc": "2026-12-18T19:22:10+00:00"
+    },
+    "1587b55265b955681429778c": {
+      "ts": 1797632191,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-18T21:02:34+00:00"
+    },
+    "37cbefa6ad5922b6e182a641": {
+      "ts": 1797632191,
+      "source": "Space.com",
+      "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+      "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+      "score": 2.8,
+      "published_utc": "2026-12-18T21:00:00+00:00"
+    },
+    "533c88f74f6fc8383788f887": {
+      "ts": 1797632191,
+      "source": "Space.com",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "score": 2.8,
+      "published_utc": "2026-12-18T20:51:42+00:00"
     }
   },
   "digest_queue": [
@@ -19754,6 +19794,30 @@
       "day_brt": "2026-12-18",
       "resumo_pt": "Resumo (PT-BR): 3 min read Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice Loura Hall Dec 18, 2026 Article Artist illustration depicting a futuristic concept of Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice Jan Spacek Jan Spacek Foundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires a linear polymer with a repeating charge to manage genetic information.",
       "queued_ts": 1797618545
+    },
+    {
+      "fp": "e7b121750425e2166a32e0b6",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T20:21:49+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 3 min read NASA-Supported Mission to Test Cryogenic Propellant Technologies Daniel Boyette Communications Specialist Dec 18, 2026 Article The LOXSAT payload, left, is displayed inside Rocket Lab’s Spacecraft Production Complex on Aug. Rocket Lab An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+      "queued_ts": 1797632193
+    },
+    {
+      "fp": "869a55248ba598e384217793",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-18T19:22:10+00:00",
+      "day_brt": "2026-12-18",
+      "resumo_pt": "Resumo (PT-BR): 4 min read NASA Takes Quantum Communications to Skies Diana Fitzgerald Writer Dec 18, 2026 Article In October 2026, researchers at NASA’s Glenn Research Center in Cleveland prepared to take off in the PC-12 aircraft to test quantum communications links. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
+      "queued_ts": 1797632193
     }
   ],
   "digests_sent": {
@@ -20625,7 +20689,9 @@
       "c1d0e570059cff7e1230f06c": true,
       "8cd537acf6803b2c5f711e90": true,
       "beffb22afe0e9023a046daa1": true,
-      "4bb59dc6bd79f21d3a7c39c3": true
+      "4bb59dc6bd79f21d3a7c39c3": true,
+      "e7b121750425e2166a32e0b6": true,
+      "869a55248ba598e384217793": true
     }
   }
 }
