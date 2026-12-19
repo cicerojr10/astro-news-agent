@@ -17792,6 +17792,31 @@
       "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
       "score": 4.680000000000001,
       "published_utc": "2026-12-18T22:46:37+00:00"
+    },
+    "fdde5df3d087ebdda0ddef42": {
+      "ts": 1797661582,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "score": 4.0,
+      "published_utc": "2026-12-19T05:05:00+00:00"
+    },
+    "0f934384b43d8bb2d1bdcfaa": {
+      "ts": 1797661582,
+      "source": "NASA Breaking News",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "score": 4.0,
+      "published_utc": "2026-12-19T03:21:02+00:00"
+    },
+    "c5f3323abc439cac2ff119ef": {
+      "ts": 1797661584,
+      "source": "Space.com",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 19: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "score": 0.0,
+      "published_utc": "2026-12-17T17:29:07+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -19738,6 +19763,30 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "fdde5df3d087ebdda0ddef42",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-19T05:05:00+00:00",
+      "day_brt": "2026-12-19",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1797661585
+    },
+    {
+      "fp": "0f934384b43d8bb2d1bdcfaa",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-19T03:21:02+00:00",
+      "day_brt": "2026-12-19",
+      "resumo_pt": "Resumo (PT-BR): 2 min read Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data Norman Schaeffler Technical Lead for Validation Test Campaigns Dec 18, 2026 Article The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+      "queued_ts": 1797661585
     }
   ],
   "digests_sent": {
@@ -20615,6 +20664,10 @@
       "869a55248ba598e384217793": true,
       "2df72b765943470aa4a2a543": true,
       "2fdd3757b6952a0a55dcfbf6": true
+    },
+    "2026-12-19": {
+      "fdde5df3d087ebdda0ddef42": true,
+      "0f934384b43d8bb2d1bdcfaa": true
     }
   }
 }
