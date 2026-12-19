@@ -17882,6 +17882,15 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
       "score": 2.8,
       "published_utc": "2026-12-19T17:45:09+00:00"
+    },
+    "14a6478dbc36cdd70b58062d": {
+      "ts": 1797721363,
+      "source": "NASASpaceflight",
+      "title": "Ariane 6 to launch with MetOp-SGB1 weather satellite",
+      "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+      "score": 0.0,
+      "published_utc": "2026-12-17T22:29:45+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -19828,18 +19837,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "998393a7b7a78d4b32f2e01e",
-      "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-      "source": "NASASpaceflight",
-      "score": 3.6,
-      "is_anomaly": false,
-      "published_utc": "2026-12-19T06:01:22+00:00",
-      "day_brt": "2026-12-19",
-      "resumo_pt": "Resumo (PT-BR): Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A by Chris Bergin December 19, 2026 written by Chris Bergin December 19, 2026 1 SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship Flight 16 now fully stacked on Pad 2 at Starbase following the rollout and stacking of Ship 43, while Booster 24 has completed its first tanking test at Launch Complex 39A (LC-39A) in Florida. Booster 23 was lifted onto the Pad 2 launch mount overnight into Friday, and Ship 43 rolled out and was stacked atop the booster early Saturday morning.",
-      "queued_ts": 1797694671
     }
   ],
   "digests_sent": {
@@ -20667,7 +20664,8 @@
       "night": true
     },
     "2026-12-19": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
