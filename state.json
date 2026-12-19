@@ -17825,6 +17825,47 @@
       "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
       "score": 3.6,
       "published_utc": "2026-12-19T06:01:22+00:00"
+    },
+    "eb213a340d537deb5c7981fa": {
+      "ts": 1797694669,
+      "source": "Spaceflight Now",
+      "title": "SpaceX launches Amazon Leo satellites from Florida",
+      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+      "score": 0.0,
+      "published_utc": "2026-12-18T22:46:37+00:00",
+      "note": "not_today"
+    },
+    "998393a7b7a78d4b32f2e01e": {
+      "ts": 1797694670,
+      "source": "NASASpaceflight",
+      "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+      "score": 3.6,
+      "published_utc": "2026-12-19T06:01:22+00:00"
+    },
+    "d06b56daef1e00de2e522793": {
+      "ts": 1797694670,
+      "source": "Space.com",
+      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+      "score": 2.8,
+      "published_utc": "2026-12-19T15:07:51+00:00"
+    },
+    "5e17df4773c4e0184a126a24": {
+      "ts": 1797694670,
+      "source": "Space.com",
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+      "score": 2.8,
+      "published_utc": "2026-12-19T15:00:00+00:00"
+    },
+    "3c737221d543bf4d0fcf1b29": {
+      "ts": 1797694670,
+      "source": "Space.com",
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "score": 2.8,
+      "published_utc": "2026-12-19T13:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19771,6 +19812,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "998393a7b7a78d4b32f2e01e",
+      "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-19T06:01:22+00:00",
+      "day_brt": "2026-12-19",
+      "resumo_pt": "Resumo (PT-BR): Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A by Chris Bergin December 19, 2026 written by Chris Bergin December 19, 2026 1 SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship Flight 16 now fully stacked on Pad 2 at Starbase following the rollout and stacking of Ship 43, while Booster 24 has completed its first tanking test at Launch Complex 39A (LC-39A) in Florida. Booster 23 was lifted onto the Pad 2 launch mount overnight into Friday, and Ship 43 rolled out and was stacked atop the booster early Saturday morning.",
+      "queued_ts": 1797694671
     }
   ],
   "digests_sent": {
@@ -20655,7 +20708,8 @@
     "2026-12-19": {
       "fdde5df3d087ebdda0ddef42": true,
       "0f934384b43d8bb2d1bdcfaa": true,
-      "0a498124dc60e94e66ea01cf": true
+      "0a498124dc60e94e66ea01cf": true,
+      "998393a7b7a78d4b32f2e01e": true
     }
   }
 }
