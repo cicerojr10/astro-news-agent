@@ -17891,6 +17891,24 @@
       "score": 0.0,
       "published_utc": "2026-12-17T22:29:45+00:00",
       "note": "not_today"
+    },
+    "81c3d1f838c2676c2ac7c264": {
+      "ts": 1797731005,
+      "source": "NASASpaceflight",
+      "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+      "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+      "score": 0.0,
+      "published_utc": "2026-12-17T22:29:45+00:00",
+      "note": "not_today"
+    },
+    "5adcd8de9438c909ffa3ca7d": {
+      "ts": 1797731006,
+      "source": "Space.com",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 21: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "score": 0.0,
+      "published_utc": "2026-12-17T17:29:07+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
