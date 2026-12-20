@@ -17909,6 +17909,22 @@
       "score": 0.0,
       "published_utc": "2026-12-17T17:29:07+00:00",
       "note": "not_today"
+    },
+    "69dd8b7d05cd0c423e7981f7": {
+      "ts": 1797750474,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "score": 4.0,
+      "published_utc": "2026-12-20T05:05:00+00:00"
+    },
+    "0420e88c09dad91d1714c0fc": {
+      "ts": 1797750475,
+      "source": "Space.com",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "score": 2.8,
+      "published_utc": "2026-12-20T05:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -19855,6 +19871,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "69dd8b7d05cd0c423e7981f7",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-20T05:05:00+00:00",
+      "day_brt": "2026-12-20",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1797750476
     }
   ],
   "digests_sent": {
@@ -20742,6 +20770,9 @@
       "0f934384b43d8bb2d1bdcfaa": true,
       "0a498124dc60e94e66ea01cf": true,
       "998393a7b7a78d4b32f2e01e": true
+    },
+    "2026-12-20": {
+      "69dd8b7d05cd0c423e7981f7": true
     }
   }
 }
