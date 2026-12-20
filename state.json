@@ -17933,6 +17933,14 @@
       "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
       "score": 3.6,
       "published_utc": "2026-12-20T04:17:49+00:00"
+    },
+    "086d22acf7fb07b3bd932da5": {
+      "ts": 1797781996,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-12-20T14:24:25+00:00"
     }
   },
   "digest_queue": [
@@ -19879,6 +19887,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "086d22acf7fb07b3bd932da5",
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "source": "Spaceflight Now",
+      "score": 4.680000000000001,
+      "is_anomaly": false,
+      "published_utc": "2026-12-20T14:24:25+00:00",
+      "day_brt": "2026-12-20",
+      "resumo_pt": "Resumo (PT-BR): Mission Reports Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16 Will Robinson-Smith December 20, 2026 2:24 p.m. SpaceX’s Starship-Super Heavy rocket is shown during final integration at Pad 2 at Starbase in the predawn hours of Dec.",
+      "queued_ts": 1797781998
     }
   ],
   "digests_sent": {
@@ -20772,7 +20792,8 @@
     },
     "2026-12-20": {
       "69dd8b7d05cd0c423e7981f7": true,
-      "bff4b40bafc03011ad96ac7c": true
+      "bff4b40bafc03011ad96ac7c": true,
+      "086d22acf7fb07b3bd932da5": true
     }
   }
 }
