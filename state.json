@@ -17941,6 +17941,33 @@
       "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
       "score": 4.680000000000001,
       "published_utc": "2026-12-20T14:24:25+00:00"
+    },
+    "9ca06c48a5ea5a0d6e4cc160": {
+      "ts": 1797788771,
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+      "score": 0.0,
+      "published_utc": "2026-12-19T15:41:30+00:00",
+      "note": "not_today"
+    },
+    "ca811cc4ad82b53f077f8f3b": {
+      "ts": 1797788771,
+      "source": "Space.com",
+      "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "score": 0.0,
+      "published_utc": "2026-12-19T13:00:00+00:00",
+      "note": "not_today"
+    },
+    "7883a8838834d9022a7b7ed8": {
+      "ts": 1797788771,
+      "source": "Space.com",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "score": 0.0,
+      "published_utc": "2026-12-18T20:51:42+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
