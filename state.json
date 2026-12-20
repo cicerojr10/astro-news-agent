@@ -17977,6 +17977,65 @@
       "score": 0.0,
       "published_utc": "2026-12-19T15:41:30+00:00",
       "note": "not_today"
+    },
+    "c917692b871fc8815ce1ba4f": {
+      "ts": 1797810776,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+      "score": 10.08,
+      "published_utc": "2026-12-20T23:40:59+00:00"
+    },
+    "dda2286456c63dbcae5e9a49": {
+      "ts": 1797810776,
+      "source": "Spaceflight Now",
+      "title": "Propellant-system leak causes scrub of Starship Flight 16",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "score": 11.700000000000001,
+      "published_utc": "2026-12-20T14:24:25+00:00"
+    },
+    "0ad80034399e7cf040fad968": {
+      "ts": 1797810777,
+      "source": "NASASpaceflight",
+      "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+      "score": 11.700000000000001,
+      "published_utc": "2026-12-20T04:17:49+00:00"
+    },
+    "ef751ea75c0c628f63ba379c": {
+      "ts": 1797810778,
+      "source": "Space.com",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "score": 11.2,
+      "published_utc": "2026-12-20T21:29:41+00:00"
+    },
+    "5c8097e2f4fc98c42e46d448": {
+      "ts": 1797810778,
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+      "score": 0.0,
+      "published_utc": "2026-12-19T15:41:30+00:00",
+      "note": "not_today"
+    },
+    "f9436b5f9bc0cda0d61cafb9": {
+      "ts": 1797810778,
+      "source": "Space.com",
+      "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "score": 0.0,
+      "published_utc": "2026-12-19T13:00:00+00:00",
+      "note": "not_today"
+    },
+    "f18b0f35c11663b7a2832e40": {
+      "ts": 1797810778,
+      "source": "Space.com",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "score": 0.0,
+      "published_utc": "2026-12-18T20:51:42+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -19923,18 +19982,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "086d22acf7fb07b3bd932da5",
-      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-      "source": "Spaceflight Now",
-      "score": 4.680000000000001,
-      "is_anomaly": false,
-      "published_utc": "2026-12-20T14:24:25+00:00",
-      "day_brt": "2026-12-20",
-      "resumo_pt": "Resumo (PT-BR): Mission Reports Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16 Will Robinson-Smith December 20, 2026 2:24 p.m. SpaceX’s Starship-Super Heavy rocket is shown during final integration at Pad 2 at Starbase in the predawn hours of Dec.",
-      "queued_ts": 1797781998
     }
   ],
   "digests_sent": {
@@ -20766,7 +20813,8 @@
       "night": true
     },
     "2026-12-20": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
@@ -20829,7 +20877,10 @@
     "2026-12-20": {
       "69dd8b7d05cd0c423e7981f7": true,
       "bff4b40bafc03011ad96ac7c": true,
-      "086d22acf7fb07b3bd932da5": true
+      "086d22acf7fb07b3bd932da5": true,
+      "dda2286456c63dbcae5e9a49": true,
+      "0ad80034399e7cf040fad968": true,
+      "ef751ea75c0c628f63ba379c": true
     }
   }
 }
