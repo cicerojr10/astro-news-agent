@@ -18036,6 +18036,14 @@
       "score": 0.0,
       "published_utc": "2026-12-18T20:51:42+00:00",
       "note": "not_today"
+    },
+    "3288963f476ad110b8151ef8": {
+      "ts": 1797846633,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "score": 4.0,
+      "published_utc": "2026-12-21T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -19982,6 +19990,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "3288963f476ad110b8151ef8",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-21T05:05:00+00:00",
+      "day_brt": "2026-12-21",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1797846634
     }
   ],
   "digests_sent": {
@@ -20881,6 +20901,9 @@
       "dda2286456c63dbcae5e9a49": true,
       "0ad80034399e7cf040fad968": true,
       "ef751ea75c0c628f63ba379c": true
+    },
+    "2026-12-21": {
+      "3288963f476ad110b8151ef8": true
     }
   }
 }
