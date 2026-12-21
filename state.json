@@ -18087,6 +18087,15 @@
       "score": 0.0,
       "published_utc": "2026-12-19T13:00:00+00:00",
       "note": "not_today"
+    },
+    "c7a4d251ca1cd5d02c85132b": {
+      "ts": 1797883115,
+      "source": "NASASpaceflight",
+      "title": "Starship Flight 16 moving into attempt 2 following Ground Side Issue",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+      "score": 0.0,
+      "published_utc": "2026-12-20T04:17:49+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
