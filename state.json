@@ -18235,6 +18235,23 @@
       "score": 0.0,
       "published_utc": "2026-12-17T17:29:07+00:00",
       "note": "not_today"
+    },
+    "3afe0fbc16cfb96b2c4e5610": {
+      "ts": 1797973209,
+      "source": "Space.com",
+      "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+      "score": 2.8,
+      "published_utc": "2026-12-22T11:00:00+00:00"
+    },
+    "389eaaaacf57c928e2f22c0e": {
+      "ts": 1797973209,
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry'",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 0.0,
+      "published_utc": "2026-12-19T15:41:30+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
