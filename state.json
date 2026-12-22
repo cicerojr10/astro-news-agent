@@ -18158,6 +18158,49 @@
       "score": 0.0,
       "published_utc": "2026-12-22T02:49:33+00:00",
       "note": "not_today"
+    },
+    "4f2ee06ab27fef50a859acb1": {
+      "ts": 1797926377,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "score": 4.0,
+      "published_utc": "2026-12-22T05:05:00+00:00"
+    },
+    "b4d7773352506107dee43474": {
+      "ts": 1797926377,
+      "source": "NASA Breaking News",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "score": 0.0,
+      "published_utc": "2026-12-21T23:43:48+00:00",
+      "note": "not_today"
+    },
+    "08430afef663b49518dc91fb": {
+      "ts": 1797926377,
+      "source": "NASA Breaking News",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "score": 0.0,
+      "published_utc": "2026-12-21T20:28:21+00:00",
+      "note": "not_today"
+    },
+    "408470e624de06e3e78675a5": {
+      "ts": 1797926377,
+      "source": "NASA Breaking News",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "score": 0.0,
+      "published_utc": "2026-12-21T19:56:24+00:00",
+      "note": "not_today"
+    },
+    "5b0e9c7d4f8017ba7332caff": {
+      "ts": 1797926379,
+      "source": "NASASpaceflight",
+      "title": "International Space Station down to one coolant loop after failure",
+      "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+      "score": 13.5,
+      "published_utc": "2026-12-22T05:26:53+00:00"
     }
   },
   "digest_queue": [
@@ -20104,6 +20147,30 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "5b0e9c7d4f8017ba7332caff",
+      "title": "International Space Station down to one coolant loop after failure",
+      "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+      "source": "NASASpaceflight",
+      "score": 13.5,
+      "is_anomaly": true,
+      "published_utc": "2026-12-22T05:26:53+00:00",
+      "day_brt": "2026-12-22",
+      "resumo_pt": "Resumo (PT-BR): International Space Station down to one coolant loop after failure by Justin Davenport December 22, 2026 written by Justin Davenport December 22, 2026 3 The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec. 21, and attempts to restart the coolant pump for that loop, Loop B, have not succeeded.",
+      "queued_ts": 1797926381
+    },
+    {
+      "fp": "4f2ee06ab27fef50a859acb1",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-22T05:05:00+00:00",
+      "day_brt": "2026-12-22",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1797926381
     }
   ],
   "digests_sent": {
@@ -20943,27 +21010,6 @@
     }
   },
   "sent_updates": {
-    "2026-12-12": {
-      "c17451bc30e69fa43068674f": true
-    },
-    "2026-12-13": {
-      "06660d6fe49af7bed873972e": true,
-      "3d18df9579524ce760f0b093": true,
-      "5a2c956c3d8fec10c49f0c96": true
-    },
-    "2026-12-14": {
-      "eb62e9e36dd9fbe491f6922f": true,
-      "0a022f9e3f1894bdbfb7b235": true,
-      "09d4a9e99eca2c24c1a64f7d": true,
-      "0c0a2cf48d6e415ca4ada1d2": true
-    },
-    "2026-12-15": {
-      "f1652c627d27e38ebb4cb260": true,
-      "a0bce98783783bf677cf1438": true,
-      "dd494d394ecdd91db5bd3d4b": true,
-      "e6ce2e71003e9f7317891ee4": true,
-      "51efbcd539d803f3d8b344d1": true
-    },
     "2026-12-16": {
       "3f5d5181090f39508995d4a4": true,
       "a1007c0db8e726277a39e0b2": true,
@@ -21010,6 +21056,10 @@
     "2026-12-21": {
       "3288963f476ad110b8151ef8": true,
       "aa38ca5e7c178a0c9aeb1e30": true
+    },
+    "2026-12-22": {
+      "5b0e9c7d4f8017ba7332caff": true,
+      "4f2ee06ab27fef50a859acb1": true
     }
   }
 }
