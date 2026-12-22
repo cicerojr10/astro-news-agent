@@ -18201,6 +18201,40 @@
       "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
       "score": 13.5,
       "published_utc": "2026-12-22T05:26:53+00:00"
+    },
+    "16235603c5b8a80e0b235e6d": {
+      "ts": 1797953691,
+      "source": "Space.com",
+      "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+      "score": 2.8,
+      "published_utc": "2026-12-22T14:00:00+00:00"
+    },
+    "06abc9ba3ae38c682588834d": {
+      "ts": 1797953691,
+      "source": "Space.com",
+      "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+      "score": 2.8,
+      "published_utc": "2026-12-22T11:00:00+00:00"
+    },
+    "b6d55991c71a19966ef38749": {
+      "ts": 1797953691,
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: It's landing day for Starship Flight 16",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 0.0,
+      "published_utc": "2026-12-19T15:41:30+00:00",
+      "note": "not_today"
+    },
+    "9e3bdea9d3bdc7d01c86886e": {
+      "ts": 1797953691,
+      "source": "Space.com",
+      "title": "Watch a powerful Ariane 6 rocket launch a European weather satellite to orbit today after delays",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "score": 0.0,
+      "published_utc": "2026-12-17T17:29:07+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
