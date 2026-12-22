@@ -18140,6 +18140,24 @@
       "score": 0.0,
       "published_utc": "2026-12-17T17:29:07+00:00",
       "note": "not_today"
+    },
+    "a176fd1eb26e6da63f96fe48": {
+      "ts": 1797910965,
+      "source": "Spaceflight Now",
+      "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "score": 0.0,
+      "published_utc": "2026-12-20T14:24:25+00:00",
+      "note": "not_today"
+    },
+    "6dda8bcbff727cc695a73546": {
+      "ts": 1797910967,
+      "source": "Space.com",
+      "title": "NASA working to fix faulty cooling unit on the International Space Station",
+      "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+      "score": 0.0,
+      "published_utc": "2026-12-22T02:49:33+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
