@@ -18096,6 +18096,50 @@
       "score": 0.0,
       "published_utc": "2026-12-20T04:17:49+00:00",
       "note": "not_today"
+    },
+    "b469e6081b474b572ce5b129": {
+      "ts": 1797904095,
+      "source": "Spaceflight Now",
+      "title": "SpaceX catches first Version 3 Super Heavy booster amid Starship Flight 16 mission",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "score": 0.0,
+      "published_utc": "2026-12-20T14:24:25+00:00",
+      "note": "not_today"
+    },
+    "71d3ced66ad7f2b298dea446": {
+      "ts": 1797904095,
+      "source": "NASASpaceflight",
+      "title": "Starship Flight 16 launches and completes first V3 Booster catch",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+      "score": 0.0,
+      "published_utc": "2026-12-20T04:17:49+00:00",
+      "note": "not_today"
+    },
+    "350da9687df2011573e027b7": {
+      "ts": 1797904096,
+      "source": "Space.com",
+      "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+      "score": 2.8,
+      "published_utc": "2026-12-21T21:48:39+00:00"
+    },
+    "ee3c58fb35639561549446ee": {
+      "ts": 1797904096,
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: Starship Flight 16 coasting in orbit after Starlink satellite deployment",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
+      "score": 0.0,
+      "published_utc": "2026-12-19T15:41:30+00:00",
+      "note": "not_today"
+    },
+    "c97eb625ac9e1e8d3250616d": {
+      "ts": 1797904096,
+      "source": "Space.com",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 22: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "score": 0.0,
+      "published_utc": "2026-12-17T17:29:07+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -20042,30 +20086,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "3288963f476ad110b8151ef8",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-21T05:05:00+00:00",
-      "day_brt": "2026-12-21",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1797846634
-    },
-    {
-      "fp": "aa38ca5e7c178a0c9aeb1e30",
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-21T15:00:28+00:00",
-      "day_brt": "2026-12-21",
-      "resumo_pt": "Resumo (PT-BR): Explore Hubble Science Hubble Space Telescope NASA’s Hubble Data Helps... Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space?",
-      "queued_ts": 1797881457
     }
   ],
   "digests_sent": {
@@ -20898,6 +20918,9 @@
     },
     "2026-12-20": {
       "morning": true,
+      "night": true
+    },
+    "2026-12-21": {
       "night": true
     }
   },
