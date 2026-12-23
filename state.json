@@ -18342,6 +18342,15 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
       "score": 2.8,
       "published_utc": "2026-12-23T11:00:00+00:00"
+    },
+    "33ffa18c4249d03b981cd458": {
+      "ts": 1798056798,
+      "source": "Spaceflight Now",
+      "title": "Arianespace launch of Metop-SGB1 delayed to January",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+      "score": 0.0,
+      "published_utc": "2026-12-20T23:40:59+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
