@@ -18252,6 +18252,39 @@
       "score": 0.0,
       "published_utc": "2026-12-19T15:41:30+00:00",
       "note": "not_today"
+    },
+    "d1d42f0dba4e447937a155b5": {
+      "ts": 1797987854,
+      "source": "NASA Breaking News",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "score": 4.0,
+      "published_utc": "2026-12-22T22:28:49+00:00"
+    },
+    "e78a6b77a2bfe77a10fb5c7b": {
+      "ts": 1797987854,
+      "source": "NASA Breaking News",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "score": 10.0,
+      "published_utc": "2026-12-22T21:57:06+00:00"
+    },
+    "a219c81243e694cb84e0d708": {
+      "ts": 1797987856,
+      "source": "Spaceflight Now",
+      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+      "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "score": 3.6,
+      "published_utc": "2026-12-22T23:26:38+00:00"
+    },
+    "e89f9f1d03a04b46677235cc": {
+      "ts": 1797987856,
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 0.0,
+      "published_utc": "2026-12-19T15:41:30+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -20198,30 +20231,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "5b0e9c7d4f8017ba7332caff",
-      "title": "International Space Station down to one coolant loop after failure",
-      "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-      "source": "NASASpaceflight",
-      "score": 13.5,
-      "is_anomaly": true,
-      "published_utc": "2026-12-22T05:26:53+00:00",
-      "day_brt": "2026-12-22",
-      "resumo_pt": "Resumo (PT-BR): International Space Station down to one coolant loop after failure by Justin Davenport December 22, 2026 written by Justin Davenport December 22, 2026 3 The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec. 21, and attempts to restart the coolant pump for that loop, Loop B, have not succeeded.",
-      "queued_ts": 1797926381
-    },
-    {
-      "fp": "4f2ee06ab27fef50a859acb1",
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-22T05:05:00+00:00",
-      "day_brt": "2026-12-22",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1797926381
     }
   ],
   "digests_sent": {
@@ -21058,6 +21067,9 @@
     },
     "2026-12-21": {
       "night": true
+    },
+    "2026-12-22": {
+      "night": true
     }
   },
   "sent_updates": {
@@ -21110,7 +21122,10 @@
     },
     "2026-12-22": {
       "5b0e9c7d4f8017ba7332caff": true,
-      "4f2ee06ab27fef50a859acb1": true
+      "4f2ee06ab27fef50a859acb1": true,
+      "e78a6b77a2bfe77a10fb5c7b": true,
+      "d1d42f0dba4e447937a155b5": true,
+      "a219c81243e694cb84e0d708": true
     }
   }
 }
