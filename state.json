@@ -18310,6 +18310,38 @@
       "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
       "score": 2.8,
       "published_utc": "2026-12-23T11:00:00+00:00"
+    },
+    "75d197eb0dcf0eaf74998f7d": {
+      "ts": 1798047551,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "score": 4.0,
+      "published_utc": "2026-12-23T16:02:41+00:00"
+    },
+    "e84c60589d07daefbed83870": {
+      "ts": 1798047551,
+      "source": "NASA Breaking News",
+      "title": "Christmas in Low Earth Orbit",
+      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "score": 4.0,
+      "published_utc": "2026-12-23T15:53:02+00:00"
+    },
+    "0bb5dd71aa0ed935185fecc7": {
+      "ts": 1798047552,
+      "source": "Space.com",
+      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+      "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+      "score": 2.8,
+      "published_utc": "2026-12-23T16:00:00+00:00"
+    },
+    "2ac9122a296056bee83904a9": {
+      "ts": 1798047552,
+      "source": "Space.com",
+      "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+      "score": 2.8,
+      "published_utc": "2026-12-23T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -20256,6 +20288,30 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "75d197eb0dcf0eaf74998f7d",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-23T16:02:41+00:00",
+      "day_brt": "2026-12-23",
+      "resumo_pt": "Resumo (PT-BR): 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission Jet Propulsion Laboratory Dec 23, 2026 Article NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. Credit: NASA/JPL-Caltech/MSSS On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
+      "queued_ts": 1798047555
+    },
+    {
+      "fp": "e84c60589d07daefbed83870",
+      "title": "Christmas in Low Earth Orbit",
+      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-23T15:53:02+00:00",
+      "day_brt": "2026-12-23",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Christmas in Low Earth Orbit HQ Web Team Dec 23, 2026 Image Article NASA NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes.",
+      "queued_ts": 1798047555
     }
   ],
   "digests_sent": {
@@ -21156,7 +21212,9 @@
       "a219c81243e694cb84e0d708": true
     },
     "2026-12-23": {
-      "427f163f0f73b03e44c1999c": true
+      "427f163f0f73b03e44c1999c": true,
+      "75d197eb0dcf0eaf74998f7d": true,
+      "e84c60589d07daefbed83870": true
     }
   }
 }
