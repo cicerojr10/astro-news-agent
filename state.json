@@ -18294,6 +18294,14 @@
       "score": 0.0,
       "published_utc": "2026-12-20T04:17:49+00:00",
       "note": "not_today"
+    },
+    "427f163f0f73b03e44c1999c": {
+      "ts": 1798009478,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "score": 4.0,
+      "published_utc": "2026-12-23T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -20240,6 +20248,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "427f163f0f73b03e44c1999c",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-23T05:05:00+00:00",
+      "day_brt": "2026-12-23",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1798009482
     }
   ],
   "digests_sent": {
@@ -21135,6 +21155,9 @@
       "e78a6b77a2bfe77a10fb5c7b": true,
       "d1d42f0dba4e447937a155b5": true,
       "a219c81243e694cb84e0d708": true
+    },
+    "2026-12-23": {
+      "427f163f0f73b03e44c1999c": true
     }
   }
 }
