@@ -18376,6 +18376,22 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
       "score": 4.0,
       "published_utc": "2026-12-24T05:05:00+00:00"
+    },
+    "e838c5d277c73aa8cd0d0962": {
+      "ts": 1798121537,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "score": 4.0,
+      "published_utc": "2026-12-24T10:00:00+00:00"
+    },
+    "0b876fda94a6d29bcb9bfedf": {
+      "ts": 1798121538,
+      "source": "Spaceflight Now",
+      "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "score": 9.0,
+      "published_utc": "2026-12-24T13:35:32+00:00"
     }
   },
   "digest_queue": [
@@ -20322,18 +20338,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "016504a7c7c7c18c582a15ac",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "source": "NASA Breaking News",
-      "score": 4.0,
-      "is_anomaly": false,
-      "published_utc": "2026-12-24T05:05:00+00:00",
-      "day_brt": "2026-12-24",
-      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "queued_ts": 1798093675
     }
   ],
   "digests_sent": {
@@ -21177,6 +21181,9 @@
     "2026-12-23": {
       "morning": true,
       "night": true
+    },
+    "2026-12-24": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -21241,7 +21248,9 @@
       "589a427dddd7e83827dcdf0d": true
     },
     "2026-12-24": {
-      "016504a7c7c7c18c582a15ac": true
+      "016504a7c7c7c18c582a15ac": true,
+      "0b876fda94a6d29bcb9bfedf": true,
+      "e838c5d277c73aa8cd0d0962": true
     }
   }
 }
