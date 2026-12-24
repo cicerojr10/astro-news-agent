@@ -20370,18 +20370,6 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
-    },
-    {
-      "fp": "86f26cd58bb3c32426f727f7",
-      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
-      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-      "source": "Spaceflight Now",
-      "score": 9.0,
-      "is_anomaly": true,
-      "published_utc": "2026-12-24T13:35:32+00:00",
-      "day_brt": "2026-12-24",
-      "resumo_pt": "Resumo (PT-BR): Space Station Stuck coolant line connector throws wrench into spacewalk timeline William Harwood December 24, 2026 1:35 p.m. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk work outside the space station Dec,.",
-      "queued_ts": 1798142360
     }
   ],
   "digests_sent": {
@@ -21227,7 +21215,8 @@
       "night": true
     },
     "2026-12-24": {
-      "morning": true
+      "morning": true,
+      "night": true
     }
   },
   "sent_updates": {
