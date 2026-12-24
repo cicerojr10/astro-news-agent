@@ -18359,6 +18359,15 @@
       "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
       "score": 3.6,
       "published_utc": "2026-12-23T22:36:15+00:00"
+    },
+    "1946108d5a8cfd56710d0007": {
+      "ts": 1798081286,
+      "source": "Spaceflight Now",
+      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+      "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+      "score": 0.0,
+      "published_utc": "2026-12-24T01:34:58+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
