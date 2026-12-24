@@ -18392,6 +18392,38 @@
       "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
       "score": 9.0,
       "published_utc": "2026-12-24T13:35:32+00:00"
+    },
+    "86f26cd58bb3c32426f727f7": {
+      "ts": 1798142358,
+      "source": "Spaceflight Now",
+      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "score": 9.0,
+      "published_utc": "2026-12-24T13:35:32+00:00"
+    },
+    "2592fb452259dbb7a7d52e3e": {
+      "ts": 1798142358,
+      "source": "Space.com",
+      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "score": 2.8,
+      "published_utc": "2026-12-24T19:08:06+00:00"
+    },
+    "7a87d07802129cd87e0b2d85": {
+      "ts": 1798142358,
+      "source": "Space.com",
+      "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+      "link": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "score": 2.8,
+      "published_utc": "2026-12-24T19:00:00+00:00"
+    },
+    "a08a778b267fdd84dc184922": {
+      "ts": 1798142358,
+      "source": "Space.com",
+      "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+      "link": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+      "score": 2.8,
+      "published_utc": "2026-12-24T18:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -20338,6 +20370,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "86f26cd58bb3c32426f727f7",
+      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "source": "Spaceflight Now",
+      "score": 9.0,
+      "is_anomaly": true,
+      "published_utc": "2026-12-24T13:35:32+00:00",
+      "day_brt": "2026-12-24",
+      "resumo_pt": "Resumo (PT-BR): Space Station Stuck coolant line connector throws wrench into spacewalk timeline William Harwood December 24, 2026 1:35 p.m. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk work outside the space station Dec,.",
+      "queued_ts": 1798142360
     }
   ],
   "digests_sent": {
@@ -21250,7 +21294,8 @@
     "2026-12-24": {
       "016504a7c7c7c18c582a15ac": true,
       "0b876fda94a6d29bcb9bfedf": true,
-      "e838c5d277c73aa8cd0d0962": true
+      "e838c5d277c73aa8cd0d0962": true,
+      "86f26cd58bb3c32426f727f7": true
     }
   }
 }
