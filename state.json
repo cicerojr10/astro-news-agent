@@ -18424,6 +18424,14 @@
       "link": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
       "score": 2.8,
       "published_utc": "2026-12-24T18:00:00+00:00"
+    },
+    "ef45e5ae42a08af36d4538fb": {
+      "ts": 1798196474,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "score": 4.0,
+      "published_utc": "2026-12-25T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -21217,6 +21225,9 @@
     "2026-12-24": {
       "morning": true,
       "night": true
+    },
+    "2026-12-25": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -21285,6 +21296,9 @@
       "0b876fda94a6d29bcb9bfedf": true,
       "e838c5d277c73aa8cd0d0962": true,
       "86f26cd58bb3c32426f727f7": true
+    },
+    "2026-12-25": {
+      "ef45e5ae42a08af36d4538fb": true
     }
   }
 }
