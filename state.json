@@ -18448,6 +18448,22 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "score": 4.0,
       "published_utc": "2026-12-26T05:05:00+00:00"
+    },
+    "d6cfe5c07b7bd51bec0e5d65": {
+      "ts": 1798303303,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+      "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "score": 12.78,
+      "published_utc": "2026-12-26T16:07:23+00:00"
+    },
+    "c83409ec8d1f8451bfdbed8d": {
+      "ts": 1798303303,
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-26T16:26:51+00:00"
     }
   },
   "digest_queue": [
@@ -20406,6 +20422,18 @@
       "day_brt": "2026-12-26",
       "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
       "queued_ts": 1798274445
+    },
+    {
+      "fp": "d6cfe5c07b7bd51bec0e5d65",
+      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+      "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "source": "Spaceflight Now",
+      "score": 12.78,
+      "is_anomaly": true,
+      "published_utc": "2026-12-26T16:07:23+00:00",
+      "day_brt": "2026-12-26",
+      "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays Steven Young December 26, 2026 4:07 p.m. A Falcon 9 rocket stands on pad 4E at Vandenberg Space Force Base on Dec.",
+      "queued_ts": 1798303304
     }
   ],
   "digests_sent": {
@@ -21294,7 +21322,8 @@
       "ef45e5ae42a08af36d4538fb": true
     },
     "2026-12-26": {
-      "9072db44ad404a6783d19823": true
+      "9072db44ad404a6783d19823": true,
+      "d6cfe5c07b7bd51bec0e5d65": true
     }
   }
 }
