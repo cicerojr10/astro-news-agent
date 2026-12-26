@@ -18440,6 +18440,14 @@
       "link": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
       "score": 2.8,
       "published_utc": "2026-12-25T13:00:00+00:00"
+    },
+    "9072db44ad404a6783d19823": {
+      "ts": 1798274442,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "score": 4.0,
+      "published_utc": "2026-12-26T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -20386,6 +20394,18 @@
       "day_brt": "2026-12-15",
       "resumo_pt": "Resumo (PT-BR): 1 min read Great Egret at NASA Kennedy HQ Web Team Dec 15, 2026 Image Article NASA/Jonathan Shaban A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge .",
       "queued_ts": 1797362703
+    },
+    {
+      "fp": "9072db44ad404a6783d19823",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-26T05:05:00+00:00",
+      "day_brt": "2026-12-26",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1798274445
     }
   ],
   "digests_sent": {
@@ -21239,41 +21259,6 @@
     }
   },
   "sent_updates": {
-    "2026-12-16": {
-      "3f5d5181090f39508995d4a4": true,
-      "a1007c0db8e726277a39e0b2": true,
-      "4591c897f6498472603b1b0b": true,
-      "87f579fa5ef075bdac71cd9d": true,
-      "e61a200dab71070bbe130af0": true,
-      "cf5d4bc81af9f30b52e46cf2": true,
-      "a8c42fb0a33e86165d2fa3dd": true,
-      "98e95d95f5fc7d6203a3e006": true
-    },
-    "2026-12-17": {
-      "89688f479b16b6de660a27a9": true,
-      "8070868cae74d2bf33ad56e2": true,
-      "33c1e54f474db17a9e0ea707": true,
-      "d45507231024f296d0103678": true,
-      "c0c300629eabaab8d685cd40": true,
-      "eb9fae60ac134e09326df9c6": true
-    },
-    "2026-12-18": {
-      "5712409ba15f8780e78a8647": true,
-      "c1d0e570059cff7e1230f06c": true,
-      "8cd537acf6803b2c5f711e90": true,
-      "beffb22afe0e9023a046daa1": true,
-      "4bb59dc6bd79f21d3a7c39c3": true,
-      "e7b121750425e2166a32e0b6": true,
-      "869a55248ba598e384217793": true,
-      "2df72b765943470aa4a2a543": true,
-      "2fdd3757b6952a0a55dcfbf6": true
-    },
-    "2026-12-19": {
-      "fdde5df3d087ebdda0ddef42": true,
-      "0f934384b43d8bb2d1bdcfaa": true,
-      "0a498124dc60e94e66ea01cf": true,
-      "998393a7b7a78d4b32f2e01e": true
-    },
     "2026-12-20": {
       "69dd8b7d05cd0c423e7981f7": true,
       "bff4b40bafc03011ad96ac7c": true,
@@ -21307,6 +21292,9 @@
     },
     "2026-12-25": {
       "ef45e5ae42a08af36d4538fb": true
+    },
+    "2026-12-26": {
+      "9072db44ad404a6783d19823": true
     }
   }
 }
