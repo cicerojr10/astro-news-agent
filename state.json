@@ -18472,6 +18472,14 @@
       "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
       "score": 11.700000000000001,
       "published_utc": "2026-12-26T16:07:23+00:00"
+    },
+    "15e1d1b6aa822673e353a656": {
+      "ts": 1798414068,
+      "source": "Spaceflight Now",
+      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+      "link": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+      "score": 9.0,
+      "published_utc": "2026-12-27T20:55:45+00:00"
     }
   },
   "digest_queue": [
@@ -21304,6 +21312,9 @@
     },
     "2026-12-25": {
       "morning": true
+    },
+    "2026-12-27": {
+      "night": true
     }
   },
   "sent_updates": {
@@ -21345,6 +21356,9 @@
       "9072db44ad404a6783d19823": true,
       "d6cfe5c07b7bd51bec0e5d65": true,
       "07d44b61c6102c7e3471f109": true
+    },
+    "2026-12-27": {
+      "15e1d1b6aa822673e353a656": true
     }
   }
 }
