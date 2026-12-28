@@ -18520,6 +18520,14 @@
       "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
       "score": 3.6,
       "published_utc": "2026-12-28T16:38:40+00:00"
+    },
+    "9e1ad50dc9194020ed10ee6b": {
+      "ts": 1798493403,
+      "source": "NASA Breaking News",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "score": 4.0,
+      "published_utc": "2026-12-28T20:58:44+00:00"
     }
   },
   "digest_queue": [
@@ -20538,6 +20546,18 @@
       "day_brt": "2026-12-28",
       "resumo_pt": "Resumo (PT-BR): Avio’s Vega C launches all-Italian radar constellation by Martin Smith December 28, 2026 written by Martin Smith December 28, 2026 8 Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega C mission as launch operator. The mission gives Italy’s Earth observation program, known as the International Report for an Innovative Defence of Earth (or IRIDE), its first radar satellites on its first dedicated European launch.",
       "queued_ts": 1798492449
+    },
+    {
+      "fp": "9e1ad50dc9194020ed10ee6b",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-28T20:58:44+00:00",
+      "day_brt": "2026-12-28",
+      "resumo_pt": "Resumo (PT-BR): 4 min read NASA, Artemis Accords Partners Build Momentum for Lunar Exploration Elizabeth Shaw Dec 28, 2026 Article More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.",
+      "queued_ts": 1798493406
     }
   ],
   "digests_sent": {
@@ -21444,7 +21464,8 @@
       "16eeaace56b5fdf1d81c3ba9": true,
       "566c356614bafbf19eb9fffb": true,
       "4dbe91fc9e51f8417176f005": true,
-      "bfb5071279fa6f4806a88009": true
+      "bfb5071279fa6f4806a88009": true,
+      "9e1ad50dc9194020ed10ee6b": true
     }
   }
 }
