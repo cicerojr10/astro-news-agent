@@ -18496,6 +18496,30 @@
       "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
       "score": 7.0,
       "published_utc": "2026-12-28T11:00:00+00:00"
+    },
+    "566c356614bafbf19eb9fffb": {
+      "ts": 1798492445,
+      "source": "NASA Breaking News",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "score": 4.0,
+      "published_utc": "2026-12-28T15:25:51+00:00"
+    },
+    "4dbe91fc9e51f8417176f005": {
+      "ts": 1798492445,
+      "source": "NASA Breaking News",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "score": 4.0,
+      "published_utc": "2026-12-28T15:13:01+00:00"
+    },
+    "bfb5071279fa6f4806a88009": {
+      "ts": 1798492447,
+      "source": "NASASpaceflight",
+      "title": "Avio’s Vega C launches all-Italian radar constellation",
+      "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+      "score": 3.6,
+      "published_utc": "2026-12-28T16:38:40+00:00"
     }
   },
   "digest_queue": [
@@ -20478,6 +20502,42 @@
       "day_brt": "2026-12-26",
       "resumo_pt": "Resumo (PT-BR): Falcon 9 SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays Steven Young December 26, 2026 4:07 p.m. A SpaceX Falcon 9 rocket soars away from Vandenberg Space Force Base during the Starlink 15-21 mission on Dec.",
       "queued_ts": 1798336965
+    },
+    {
+      "fp": "566c356614bafbf19eb9fffb",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-28T15:25:51+00:00",
+      "day_brt": "2026-12-28",
+      "resumo_pt": "Resumo (PT-BR): 5 min read From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data Joseph Smith Dec 28, 2026 Article Contents The CSDA Data Evaluation Process A Collaborative Approach to Assessing Commercial Data From Transparency to Adoption NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the agency's Earth system science and applications missions. At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic systems by offering complementary data and imagery with higher spatial resolution and unique arrays of spectral bands.",
+      "queued_ts": 1798492449
+    },
+    {
+      "fp": "4dbe91fc9e51f8417176f005",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-28T15:13:01+00:00",
+      "day_brt": "2026-12-28",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Webb Telescope Brings Hidden Stars to Light HQ Web Team Dec 28, 2026 Image Article ESA/Webb, NASA & CSA, P. Nota NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.",
+      "queued_ts": 1798492449
+    },
+    {
+      "fp": "bfb5071279fa6f4806a88009",
+      "title": "Avio’s Vega C launches all-Italian radar constellation",
+      "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-28T16:38:40+00:00",
+      "day_brt": "2026-12-28",
+      "resumo_pt": "Resumo (PT-BR): Avio’s Vega C launches all-Italian radar constellation by Martin Smith December 28, 2026 written by Martin Smith December 28, 2026 8 Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega C mission as launch operator. The mission gives Italy’s Earth observation program, known as the International Report for an Innovative Defence of Earth (or IRIDE), its first radar satellites on its first dedicated European launch.",
+      "queued_ts": 1798492449
     }
   ],
   "digests_sent": {
@@ -21381,7 +21441,10 @@
     },
     "2026-12-28": {
       "6c76baddab6df4a4f800bb29": true,
-      "16eeaace56b5fdf1d81c3ba9": true
+      "16eeaace56b5fdf1d81c3ba9": true,
+      "566c356614bafbf19eb9fffb": true,
+      "4dbe91fc9e51f8417176f005": true,
+      "bfb5071279fa6f4806a88009": true
     }
   }
 }
