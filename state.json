@@ -18480,6 +18480,22 @@
       "link": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
       "score": 9.0,
       "published_utc": "2026-12-27T20:55:45+00:00"
+    },
+    "16eeaace56b5fdf1d81c3ba9": {
+      "ts": 1798456230,
+      "source": "NASASpaceflight",
+      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+      "score": 3.6,
+      "published_utc": "2026-12-28T04:44:00+00:00"
+    },
+    "6c76baddab6df4a4f800bb29": {
+      "ts": 1798456231,
+      "source": "Space.com",
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "score": 7.0,
+      "published_utc": "2026-12-28T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -21315,6 +21331,9 @@
     },
     "2026-12-27": {
       "night": true
+    },
+    "2026-12-28": {
+      "morning": true
     }
   },
   "sent_updates": {
@@ -21359,6 +21378,10 @@
     },
     "2026-12-27": {
       "15e1d1b6aa822673e353a656": true
+    },
+    "2026-12-28": {
+      "6c76baddab6df4a4f800bb29": true,
+      "16eeaace56b5fdf1d81c3ba9": true
     }
   }
 }
