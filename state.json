@@ -18537,6 +18537,38 @@
       "score": 0.0,
       "published_utc": "2026-12-28T11:00:00+00:00",
       "note": "not_today"
+    },
+    "fa04a83709d07ba2b37a2c59": {
+      "ts": 1798568472,
+      "source": "NASA Breaking News",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "score": 4.0,
+      "published_utc": "2026-12-29T15:23:02+00:00"
+    },
+    "7cf36b2caa137f9e89934f35": {
+      "ts": 1798568473,
+      "source": "Spaceflight Now",
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "score": 4.680000000000001,
+      "published_utc": "2026-12-29T17:56:06+00:00"
+    },
+    "be73a93ab1a33da727abe39d": {
+      "ts": 1798568475,
+      "source": "Space.com",
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+      "score": 2.8,
+      "published_utc": "2026-12-29T13:00:00+00:00"
+    },
+    "ad1c2d211694bdc35c0ba8e7": {
+      "ts": 1798568475,
+      "source": "Space.com",
+      "title": "The top 10 astronomical discoveries of 2026",
+      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "score": 8.399999999999999,
+      "published_utc": "2026-12-29T11:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -20567,6 +20599,42 @@
       "day_brt": "2026-12-28",
       "resumo_pt": "Resumo (PT-BR): 4 min read NASA, Artemis Accords Partners Build Momentum for Lunar Exploration Elizabeth Shaw Dec 28, 2026 Article More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.",
       "queued_ts": 1798493406
+    },
+    {
+      "fp": "ad1c2d211694bdc35c0ba8e7",
+      "title": "The top 10 astronomical discoveries of 2026",
+      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "source": "Space.com",
+      "score": 8.399999999999999,
+      "is_anomaly": true,
+      "published_utc": "2026-12-29T11:00:00+00:00",
+      "day_brt": "2026-12-29",
+      "resumo_pt": "Resumo (PT-BR): Astronomy The top 10 astronomical discoveries of 2026 News By Keith Cooper Published 29 December 2026 15 min read From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all. When you purchase through links on our site, we may earn an affiliate commission.",
+      "queued_ts": 1798568477
+    },
+    {
+      "fp": "7cf36b2caa137f9e89934f35",
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "source": "Spaceflight Now",
+      "score": 4.680000000000001,
+      "is_anomaly": false,
+      "published_utc": "2026-12-29T17:56:06+00:00",
+      "day_brt": "2026-12-29",
+      "resumo_pt": "Resumo (PT-BR): Falcon 9 Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. File photo of a Falcon 9 fueled for launch at pad 4E at Vandenberg Space Force Base, California.",
+      "queued_ts": 1798568477
+    },
+    {
+      "fp": "fa04a83709d07ba2b37a2c59",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-29T15:23:02+00:00",
+      "day_brt": "2026-12-29",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Dramatic, Colorful Scene in Orion A HQ Web Team Dec 29, 2026 Image Article Orion A is a star-forming region that resembles icicles. X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T.",
+      "queued_ts": 1798568477
     }
   ],
   "digests_sent": {
@@ -21475,6 +21543,11 @@
       "4dbe91fc9e51f8417176f005": true,
       "bfb5071279fa6f4806a88009": true,
       "9e1ad50dc9194020ed10ee6b": true
+    },
+    "2026-12-29": {
+      "ad1c2d211694bdc35c0ba8e7": true,
+      "7cf36b2caa137f9e89934f35": true,
+      "fa04a83709d07ba2b37a2c59": true
     }
   }
 }
