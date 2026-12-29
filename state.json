@@ -18528,6 +18528,15 @@
       "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "score": 4.0,
       "published_utc": "2026-12-28T20:58:44+00:00"
+    },
+    "cd3d252c10e89f544a77cd0b": {
+      "ts": 1798516428,
+      "source": "Space.com",
+      "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "score": 0.0,
+      "published_utc": "2026-12-28T11:00:00+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
