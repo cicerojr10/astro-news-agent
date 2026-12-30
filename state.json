@@ -18585,6 +18585,31 @@
       "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
       "score": 8.1,
       "published_utc": "2026-12-29T17:56:06+00:00"
+    },
+    "c5651ecd1f83b0eb5e62a611": {
+      "ts": 1798614695,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "score": 4.0,
+      "published_utc": "2026-12-30T05:05:00+00:00"
+    },
+    "996177824c831c2a23633a3a": {
+      "ts": 1798614695,
+      "source": "NASA Breaking News",
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "score": 4.0,
+      "published_utc": "2026-12-30T05:00:00+00:00"
+    },
+    "c0a671f4df5810afdec7e83d": {
+      "ts": 1798614695,
+      "source": "NASA Breaking News",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "score": 0.0,
+      "published_utc": "2026-12-29T21:05:59+00:00",
+      "note": "not_today"
     }
   },
   "digest_queue": [
@@ -20615,6 +20640,30 @@
       "day_brt": "2026-12-28",
       "resumo_pt": "Resumo (PT-BR): 4 min read NASA, Artemis Accords Partners Build Momentum for Lunar Exploration Elizabeth Shaw Dec 28, 2026 Article More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.",
       "queued_ts": 1798493406
+    },
+    {
+      "fp": "c5651ecd1f83b0eb5e62a611",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-30T05:05:00+00:00",
+      "day_brt": "2026-12-30",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1798614698
+    },
+    {
+      "fp": "996177824c831c2a23633a3a",
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "day_brt": "2026-12-30",
+      "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Counting Down to 2027:... Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 3 min read Counting Down to 2027: Two Image of the Day for December 30, 2026 A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "queued_ts": 1798614698
     }
   ],
   "digests_sent": {
@@ -21477,31 +21526,6 @@
     }
   },
   "sent_updates": {
-    "2026-12-20": {
-      "69dd8b7d05cd0c423e7981f7": true,
-      "bff4b40bafc03011ad96ac7c": true,
-      "086d22acf7fb07b3bd932da5": true,
-      "dda2286456c63dbcae5e9a49": true,
-      "0ad80034399e7cf040fad968": true,
-      "ef751ea75c0c628f63ba379c": true
-    },
-    "2026-12-21": {
-      "3288963f476ad110b8151ef8": true,
-      "aa38ca5e7c178a0c9aeb1e30": true
-    },
-    "2026-12-22": {
-      "5b0e9c7d4f8017ba7332caff": true,
-      "4f2ee06ab27fef50a859acb1": true,
-      "e78a6b77a2bfe77a10fb5c7b": true,
-      "d1d42f0dba4e447937a155b5": true,
-      "a219c81243e694cb84e0d708": true
-    },
-    "2026-12-23": {
-      "427f163f0f73b03e44c1999c": true,
-      "75d197eb0dcf0eaf74998f7d": true,
-      "e84c60589d07daefbed83870": true,
-      "589a427dddd7e83827dcdf0d": true
-    },
     "2026-12-24": {
       "016504a7c7c7c18c582a15ac": true,
       "0b876fda94a6d29bcb9bfedf": true,
@@ -21533,6 +21557,10 @@
       "fa04a83709d07ba2b37a2c59": true,
       "7e7a6c0afa8f19718de9aba0": true,
       "c6bbfbddcbd30b63bc6f9fd6": true
+    },
+    "2026-12-30": {
+      "c5651ecd1f83b0eb5e62a611": true,
+      "996177824c831c2a23633a3a": true
     }
   }
 }
