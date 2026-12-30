@@ -18626,6 +18626,30 @@
       "link": "https://www.nasa.gov/image-article/snowy-chicago/",
       "score": 4.0,
       "published_utc": "2026-12-30T16:33:12+00:00"
+    },
+    "909516891e81f46bdeceecb8": {
+      "ts": 1798665892,
+      "source": "NASA Breaking News",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "score": 4.0,
+      "published_utc": "2026-12-30T20:20:27+00:00"
+    },
+    "62eb94f73e97507c5395ef53": {
+      "ts": 1798665892,
+      "source": "NASA Breaking News",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "score": 4.0,
+      "published_utc": "2026-12-30T19:21:39+00:00"
+    },
+    "30ac144640650a4138dcac12": {
+      "ts": 1798665892,
+      "source": "NASA Breaking News",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "score": 4.0,
+      "published_utc": "2026-12-30T19:07:59+00:00"
     }
   },
   "digest_queue": [
@@ -20692,6 +20716,42 @@
       "day_brt": "2026-12-30",
       "resumo_pt": "Resumo (PT-BR): 1 min read Snowy Chicago HQ Web Team Dec 30, 2026 Image Article CSA/Joshua Kutryk A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
       "queued_ts": 1798654155
+    },
+    {
+      "fp": "909516891e81f46bdeceecb8",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-30T20:20:27+00:00",
+      "day_brt": "2026-12-30",
+      "resumo_pt": "Resumo (PT-BR): 5 min read 2026 NASA Engineering & Safety Center Honor Awards Alexandra Walker Dec 30, 2026 Article Contents NESC Leadership Award NESC Engineering Excellence Award NESC Administrative Excellence Award NESC Group Achievement Award NASA Engineering and Safety Center (NESC) portraits and Honor Awards Ceremony photos. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+      "queued_ts": 1798665896
+    },
+    {
+      "fp": "62eb94f73e97507c5395ef53",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-30T19:21:39+00:00",
+      "day_brt": "2026-12-30",
+      "resumo_pt": "Resumo (PT-BR): 7 min read NASA’s Artemis III Short Stack Tanking Test Countdown Explained Antonia Jaramillo Dec 30, 2026 Article NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday, Dec. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission.",
+      "queued_ts": 1798665896
+    },
+    {
+      "fp": "30ac144640650a4138dcac12",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-30T19:07:59+00:00",
+      "day_brt": "2026-12-30",
+      "resumo_pt": "Resumo (PT-BR): 4 min read TB 26-11: Woven Fabric for Use in a High Oxygen Environment Alexandra Walker Dec 30, 2026 Article For more information, contact Kamili J. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions.",
+      "queued_ts": 1798665896
     }
   ],
   "digests_sent": {
@@ -21589,7 +21649,10 @@
     "2026-12-30": {
       "c5651ecd1f83b0eb5e62a611": true,
       "996177824c831c2a23633a3a": true,
-      "fc8b316b99b5c51d378ebc45": true
+      "fc8b316b99b5c51d378ebc45": true,
+      "909516891e81f46bdeceecb8": true,
+      "62eb94f73e97507c5395ef53": true,
+      "30ac144640650a4138dcac12": true
     }
   }
 }
