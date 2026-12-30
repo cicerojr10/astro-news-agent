@@ -18618,6 +18618,14 @@
       "link": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
       "score": 2.8,
       "published_utc": "2026-12-30T11:00:00+00:00"
+    },
+    "fc8b316b99b5c51d378ebc45": {
+      "ts": 1798654153,
+      "source": "NASA Breaking News",
+      "title": "Snowy Chicago",
+      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "score": 4.0,
+      "published_utc": "2026-12-30T16:33:12+00:00"
     }
   },
   "digest_queue": [
@@ -20672,6 +20680,18 @@
       "day_brt": "2026-12-30",
       "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Counting Down to 2027:... Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 3 min read Counting Down to 2027: Two Image of the Day for December 30, 2026 A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
       "queued_ts": 1798614698
+    },
+    {
+      "fp": "fc8b316b99b5c51d378ebc45",
+      "title": "Snowy Chicago",
+      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-30T16:33:12+00:00",
+      "day_brt": "2026-12-30",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Snowy Chicago HQ Web Team Dec 30, 2026 Image Article CSA/Joshua Kutryk A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+      "queued_ts": 1798654155
     }
   ],
   "digests_sent": {
@@ -21568,7 +21588,8 @@
     },
     "2026-12-30": {
       "c5651ecd1f83b0eb5e62a611": true,
-      "996177824c831c2a23633a3a": true
+      "996177824c831c2a23633a3a": true,
+      "fc8b316b99b5c51d378ebc45": true
     }
   }
 }
