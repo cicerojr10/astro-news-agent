@@ -18666,6 +18666,22 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
       "score": 4.0,
       "published_utc": "2026-12-31T05:00:00+00:00"
+    },
+    "66fb4b76fd5b6a9bf60b9a66": {
+      "ts": 1798735336,
+      "source": "NASA Breaking News",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "score": 4.0,
+      "published_utc": "2026-12-31T15:38:20+00:00"
+    },
+    "836d88a28654af75d7265564": {
+      "ts": 1798735339,
+      "source": "Space.com",
+      "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+      "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+      "score": 2.8,
+      "published_utc": "2026-12-31T16:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -20720,6 +20736,18 @@
       "day_brt": "2026-12-31",
       "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Counting Down to 2027:... Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 3 min read Counting Down to 2027: One Image of the Day for December 31, 2026 A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.” NASA Earth Observatory Dec 31, 2026 Article View more Images of the Day: Dec 30, 2026 Instruments: Landsat 8 — OLI Topics: Clouds Topography Rugged terrain on New Zealand’s South Island gives rise to a distinctive lenticular cloud formation on September 7, 2024, captured by the OLI (Operational Land Imager) on Landsat 8 .",
       "queued_ts": 1798706257
+    },
+    {
+      "fp": "66fb4b76fd5b6a9bf60b9a66",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-31T15:38:20+00:00",
+      "day_brt": "2026-12-31",
+      "resumo_pt": "Resumo (PT-BR): 1 min read Artemis III SLS Short Stack Rolls Out HQ Web Team Dec 31, 2026 Image Article NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
+      "queued_ts": 1798735339
     }
   ],
   "digests_sent": {
@@ -21627,7 +21655,8 @@
     },
     "2026-12-31": {
       "7cc81e65079f6cb92e154bc3": true,
-      "6386f40fc04283f4823c5564": true
+      "6386f40fc04283f4823c5564": true,
+      "66fb4b76fd5b6a9bf60b9a66": true
     }
   }
 }
