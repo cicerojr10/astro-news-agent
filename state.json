@@ -18650,6 +18650,22 @@
       "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
       "score": 4.0,
       "published_utc": "2026-12-30T19:07:59+00:00"
+    },
+    "7cc81e65079f6cb92e154bc3": {
+      "ts": 1798706253,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "score": 4.0,
+      "published_utc": "2026-12-31T05:05:00+00:00"
+    },
+    "6386f40fc04283f4823c5564": {
+      "ts": 1798706254,
+      "source": "NASA Breaking News",
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "score": 4.0,
+      "published_utc": "2026-12-31T05:00:00+00:00"
     }
   },
   "digest_queue": [
@@ -20680,6 +20696,30 @@
       "day_brt": "2026-12-28",
       "resumo_pt": "Resumo (PT-BR): 4 min read NASA, Artemis Accords Partners Build Momentum for Lunar Exploration Elizabeth Shaw Dec 28, 2026 Article More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.",
       "queued_ts": 1798493406
+    },
+    {
+      "fp": "7cc81e65079f6cb92e154bc3",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-31T05:05:00+00:00",
+      "day_brt": "2026-12-31",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1798706257
+    },
+    {
+      "fp": "6386f40fc04283f4823c5564",
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2026-12-31T05:00:00+00:00",
+      "day_brt": "2026-12-31",
+      "resumo_pt": "Resumo (PT-BR): Earth Observatory Science Earth Observatory Counting Down to 2027:... Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search 3 min read Counting Down to 2027: One Image of the Day for December 31, 2026 A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.” NASA Earth Observatory Dec 31, 2026 Article View more Images of the Day: Dec 30, 2026 Instruments: Landsat 8 — OLI Topics: Clouds Topography Rugged terrain on New Zealand’s South Island gives rise to a distinctive lenticular cloud formation on September 7, 2024, captured by the OLI (Operational Land Imager) on Landsat 8 .",
+      "queued_ts": 1798706257
     }
   ],
   "digests_sent": {
@@ -21584,6 +21624,10 @@
       "909516891e81f46bdeceecb8": true,
       "62eb94f73e97507c5395ef53": true,
       "30ac144640650a4138dcac12": true
+    },
+    "2026-12-31": {
+      "7cc81e65079f6cb92e154bc3": true,
+      "6386f40fc04283f4823c5564": true
     }
   }
 }
