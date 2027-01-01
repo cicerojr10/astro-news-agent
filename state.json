@@ -18690,6 +18690,14 @@
       "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
       "score": 3.6,
       "published_utc": "2026-12-31T22:26:38+00:00"
+    },
+    "ee0158b10a8845d7935e7b8c": {
+      "ts": 1798774478,
+      "source": "NASA Breaking News",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa/",
+      "score": 4.0,
+      "published_utc": "2027-01-01T03:02:03+00:00"
     }
   },
   "digest_queue": [
@@ -20768,6 +20776,18 @@
       "day_brt": "2026-12-31",
       "resumo_pt": "Resumo (PT-BR): Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December by Eleanor Day December 31, 2026 written by Eleanor Day December 31, 2026 2 December aboard the International Space Station was expected to wind down with routine cargo unpacking, spacesuit preparation, and a packed biomedical research agenda. Instead, a sudden shutdown of an external cooling loop four days before Christmas turned the final week of 2026 into a high-stakes, three-spacewalk sprint.",
       "queued_ts": 1798771480
+    },
+    {
+      "fp": "ee0158b10a8845d7935e7b8c",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2027-01-01T03:02:03+00:00",
+      "day_brt": "2027-01-01",
+      "resumo_pt": "Resumo (PT-BR): 3 min read NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act Jennifer M. Dooren Dec 31, 2026 RELEASE 26-108 NASA Headquarters Credit: NASA On Dec.",
+      "queued_ts": 1798774481
     }
   ],
   "digests_sent": {
@@ -21678,6 +21698,9 @@
       "6386f40fc04283f4823c5564": true,
       "66fb4b76fd5b6a9bf60b9a66": true,
       "fb14bfd75c219587c2f081bd": true
+    },
+    "2027-01-01": {
+      "ee0158b10a8845d7935e7b8c": true
     }
   }
 }
