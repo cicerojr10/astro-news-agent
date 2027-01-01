@@ -18698,6 +18698,14 @@
       "link": "https://www.nasa.gov/news-release/nasa/",
       "score": 4.0,
       "published_utc": "2027-01-01T03:02:03+00:00"
+    },
+    "975c9f45db9c90d334e9819a": {
+      "ts": 1798798562,
+      "source": "NASA Breaking News",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "score": 4.0,
+      "published_utc": "2027-01-01T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -20788,6 +20796,18 @@
       "day_brt": "2027-01-01",
       "resumo_pt": "Resumo (PT-BR): 3 min read NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act Jennifer M. Dooren Dec 31, 2026 RELEASE 26-108 NASA Headquarters Credit: NASA On Dec.",
       "queued_ts": 1798774481
+    },
+    {
+      "fp": "975c9f45db9c90d334e9819a",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2027-01-01T05:05:00+00:00",
+      "day_brt": "2027-01-01",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1798798565
     }
   ],
   "digests_sent": {
@@ -21700,7 +21720,8 @@
       "fb14bfd75c219587c2f081bd": true
     },
     "2027-01-01": {
-      "ee0158b10a8845d7935e7b8c": true
+      "ee0158b10a8845d7935e7b8c": true,
+      "975c9f45db9c90d334e9819a": true
     }
   }
 }
