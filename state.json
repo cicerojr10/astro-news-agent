@@ -18682,6 +18682,14 @@
       "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
       "score": 2.8,
       "published_utc": "2026-12-31T16:00:00+00:00"
+    },
+    "fb14bfd75c219587c2f081bd": {
+      "ts": 1798771479,
+      "source": "NASASpaceflight",
+      "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+      "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+      "score": 3.6,
+      "published_utc": "2026-12-31T22:26:38+00:00"
     }
   },
   "digest_queue": [
@@ -20748,6 +20756,18 @@
       "day_brt": "2026-12-31",
       "resumo_pt": "Resumo (PT-BR): 1 min read Artemis III SLS Short Stack Rolls Out HQ Web Team Dec 31, 2026 Image Article NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
       "queued_ts": 1798735339
+    },
+    {
+      "fp": "fb14bfd75c219587c2f081bd",
+      "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+      "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+      "source": "NASASpaceflight",
+      "score": 3.6,
+      "is_anomaly": false,
+      "published_utc": "2026-12-31T22:26:38+00:00",
+      "day_brt": "2026-12-31",
+      "resumo_pt": "Resumo (PT-BR): Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December by Eleanor Day December 31, 2026 written by Eleanor Day December 31, 2026 2 December aboard the International Space Station was expected to wind down with routine cargo unpacking, spacesuit preparation, and a packed biomedical research agenda. Instead, a sudden shutdown of an external cooling loop four days before Christmas turned the final week of 2026 into a high-stakes, three-spacewalk sprint.",
+      "queued_ts": 1798771480
     }
   ],
   "digests_sent": {
@@ -21656,7 +21676,8 @@
     "2026-12-31": {
       "7cc81e65079f6cb92e154bc3": true,
       "6386f40fc04283f4823c5564": true,
-      "66fb4b76fd5b6a9bf60b9a66": true
+      "66fb4b76fd5b6a9bf60b9a66": true,
+      "fb14bfd75c219587c2f081bd": true
     }
   }
 }
