@@ -18714,6 +18714,14 @@
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
       "score": 2.8,
       "published_utc": "2027-01-01T16:33:36+00:00"
+    },
+    "e199faa3757f8f478f80d4b4": {
+      "ts": 1798887104,
+      "source": "NASA Breaking News",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "score": 4.0,
+      "published_utc": "2027-01-02T05:05:00+00:00"
     }
   },
   "digest_queue": [
@@ -20792,6 +20800,18 @@
       "day_brt": "2026-12-31",
       "resumo_pt": "Resumo (PT-BR): Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December by Eleanor Day December 31, 2026 written by Eleanor Day December 31, 2026 2 December aboard the International Space Station was expected to wind down with routine cargo unpacking, spacesuit preparation, and a packed biomedical research agenda. Instead, a sudden shutdown of an external cooling loop four days before Christmas turned the final week of 2026 into a high-stakes, three-spacewalk sprint.",
       "queued_ts": 1798771480
+    },
+    {
+      "fp": "e199faa3757f8f478f80d4b4",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "source": "NASA Breaking News",
+      "score": 4.0,
+      "is_anomaly": false,
+      "published_utc": "2027-01-02T05:05:00+00:00",
+      "day_brt": "2027-01-02",
+      "resumo_pt": "Resumo (PT-BR): Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "queued_ts": 1798887106
     }
   ],
   "digests_sent": {
@@ -21709,6 +21729,9 @@
     "2027-01-01": {
       "ee0158b10a8845d7935e7b8c": true,
       "975c9f45db9c90d334e9819a": true
+    },
+    "2027-01-02": {
+      "e199faa3757f8f478f80d4b4": true
     }
   }
 }
